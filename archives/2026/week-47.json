@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "report_title": "GitHub趋势排行榜 - 2026年第47周",
+    "year": 2026,
+    "week": 47,
+    "week_range": {
+      "start": "2026-11-15",
+      "end": "2026-11-21"
+    },
+    "total_repositories": 10,
+    "generation_date": "2026-11-21 23:59:59",
+    "next_update": "2026-11-28"
+  },
+  "repositories": [
+    {
+      "full_name": "Kianuni/Erosion-CN",
+      "rank": 1,
+      "stars": 2168,
+      "forks": 435,
+      "overall_score": 78
+    },
+    {
+      "full_name": "deepseek-ai/chat-demo",
+      "rank": 2,
+      "stars": 3707,
+      "forks": 770,
+      "overall_score": 77
+    },
+    {
+      "full_name": "hitkeeen/blender-ai-mcp-addon",
+      "rank": 3,
+      "stars": 1872,
+      "forks": 51,
+      "overall_score": 76
+    },
+    {
+      "full_name": "FrigadeHQ/yogurt",
+      "rank": 4,
+      "stars": 1734,
+      "forks": 99,
+      "overall_score": 74
+    },
+    {
+      "full_name": "apex-compute/ANR",
+      "rank": 5,
+      "stars": 2317,
+      "forks": 49,
+      "overall_score": 73
+    },
+    {
+      "full_name": "HybridRobotics/supermimic",
+      "rank": 6,
+      "stars": 1627,
+      "forks": 114,
+      "overall_score": 72
+    },
+    {
+      "full_name": "duwqijlk/muse-protocol",
+      "rank": 7,
+      "stars": 1246,
+      "forks": 517,
+      "overall_score": 72
+    },
+    {
+      "full_name": "Noniv/abyssal-garden",
+      "rank": 8,
+      "stars": 1298,
+      "forks": 200,
+      "overall_score": 70
+    },
+    {
+      "full_name": "Eynnzerr/TelemetryCleaner",
+      "rank": 9,
+      "stars": 1196,
+      "forks": 100,
+      "overall_score": 68
+    },
+    {
+      "full_name": "DevedevT/FFmpeg-GUI-Editor-Windows",
+      "rank": 10,
+      "stars": 1233,
+      "forks": 4,
+      "overall_score": 62
+    }
+  ],
+  "generated_at": "2026-11-16T09:22:52.966Z"
+}

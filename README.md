@@ -18,222 +18,223 @@
 ## 📈 本周排行榜
 
 <!-- TRENDING-START -->
-### GitHub趋势排行榜 - 2026年第46周
+### GitHub趋势排行榜 - 2026年第47周
 
-**📅 统计周期**: 2026-11-08 ~ 2026-11-14  
+**📅 统计周期**: 2026-11-15 ~ 2026-11-21  
 **📊 项目总数**: 10 个  
-**⭐ 总Star数**: 26,256  
-**🔄 更新时间**: 2026-11-14 23:59:59  
+**⭐ 总Star数**: 18,398  
+**🔄 更新时间**: 2026-11-21 23:59:59  
 
 | 排名 | 项目 | 描述 | Star | Fork | 语言 | 趋势 |
 |------|------|------|------|------|------|------|
-| 1 | [Hookshot](https://github.com/NotRexed/Hookshot) | 一个使用C++开发的开源项目：A Native Recompilation Of The Legend Of Ze... | 3,570 | 345 | C++ | 🆕 |
-| 2 | [Google_AI_Pro_2Year_ZeroCost_Auto](https://github.com/worldonlyu/Google_AI_Pro_2Year_ZeroCost_Auto) | 一个使用Python开发的开源项目：Google_AI_Pro_2Year_ZeroCost_Auto，已获得3,... | 3,315 | 1,217 | Python | 🆕 |
-| 3 | [HGhub](https://github.com/Minireel/HGhub) | 一个使用TypeScript开发的开源项目：YellowFruit third-party client，已获得4... | 4,496 | 1,742 | TypeScript | 🆕 |
-| 4 | [agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) | 一个使用TypeScript开发的开源项目：让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇... | 4,211 | 765 | TypeScript | 🆕 |
-| 5 | [sheeridVerify](https://github.com/JenkinWoo/sheeridVerify) | 一个热门的JavaScript开源项目，在GitHub上获得了1,897个star，值得关注。 | 1,897 | 1,016 | JavaScript | 🆕 |
-| 6 | [NX2navi](https://github.com/tangerineturtle1/NX2navi) | 一个热门的C开源项目，在GitHub上获得了1,690个star，值得关注。 | 1,690 | 89 | C | 🆕 |
-| 7 | [terminal-mac](https://github.com/govijr/terminal-mac) | 一个使用Swift开发的开源项目：Entire MacOS running in your terminal.，已... | 2,446 | 168 | Swift | 🆕 |
-| 8 | [cinecode](https://github.com/sarpstar/cinecode) | 一个使用Python开发的开源项目：Films made with code. Short films, long... | 1,751 | 311 | Python | 🆕 |
-| 9 | [sand3d](https://github.com/Sandflow-ai/sand3d) | 一个使用HTML开发的开源项目：3D modeling in Python, built for LLMs.，已获... | 1,514 | 169 | HTML | 🆕 |
-| 10 | [player](https://github.com/livliv-dev/player) | 一个使用TypeScript开发的开源项目：A lightweight 2.5D character player... | 1,366 | 145 | TypeScript | 🆕 |
+| 1 | [Erosion-CN](https://github.com/Kianuni/Erosion-CN) | 一个使用Swift开发的开源项目：iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（中... | 2,168 | 435 | Swift | 🆕 |
+| 2 | [chat-demo](https://github.com/deepseek-ai/chat-demo) | 一个使用TypeScript开发的开源项目：Chat Demo，已获得3,707个star。 | 3,707 | 770 | TypeScript | 🆕 |
+| 3 | [blender-ai-mcp-addon](https://github.com/hitkeeen/blender-ai-mcp-addon) | 一个使用Unknown开发的开源项目：AI assistant and MCP server for Blende... | 1,872 | 51 | Unknown | 🆕 |
+| 4 | [yogurt](https://github.com/FrigadeHQ/yogurt) | 一个使用TypeScript开发的开源项目：Private AI meeting notes that stay ... | 1,734 | 99 | TypeScript | 🆕 |
+| 5 | [ANR](https://github.com/apex-compute/ANR) | 一个使用C++开发的开源项目：Apex Neural Rendering (ANR) by Apex Comput... | 2,317 | 49 | C++ | 🆕 |
+| 6 | [supermimic](https://github.com/HybridRobotics/supermimic) | 一个使用Python开发的开源项目：Humanoid whole-body motion tracking wit... | 1,627 | 114 | Python | 🆕 |
+| 7 | [muse-protocol](https://github.com/duwqijlk/muse-protocol) | 一个使用Python开发的开源项目：muse.ai 注册与邀请码兑换协议研究（纯 HTTP Python 实现），... | 1,246 | 517 | Python | 🆕 |
+| 8 | [abyssal-garden](https://github.com/Noniv/abyssal-garden) | 一个使用JavaScript开发的开源项目：A dreamy underwater world you can s... | 1,298 | 200 | JavaScript | 🆕 |
+| 9 | [TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner) | 一个使用Kotlin开发的开源项目：基于 Shizuku 免 Root 清除国产安卓 SystemHelper、R... | 1,196 | 100 | Kotlin | 🆕 |
+| 10 | [FFmpeg-GUI-Editor-Windows](https://github.com/DevedevT/FFmpeg-GUI-Editor-Windows) | 一个使用Visual Basic .NET开发的开源项目：Lightweight portable FFmpeg ... | 1,233 | 4 | Visual Basic .NET | 🆕 |
 
 ### 🔥 详细介绍
 
-#### 1. [Hookshot](https://github.com/NotRexed/Hookshot) ![Star](https://img.shields.io/github/stars/NotRexed/Hookshot?style=social)
+#### 1. [Erosion-CN](https://github.com/Kianuni/Erosion-CN) ![Star](https://img.shields.io/github/stars/Kianuni/Erosion-CN?style=social)
 
-<img src="./images/2026/week-46/hookshot/1_hookshot.png" alt="Hookshot" width="500"/>
+<img src="./images/2026/week-47/erosion-cn/1_previewicon.png" alt="Erosion-CN" width="500"/>
 
-**📝 项目简介**: 一个使用C++开发的开源项目：A Native Recompilation Of The Legend Of Zelda: Ocarina Of Time Nintendo Switch 2 Remake，已获得3,570个star。
-
-**✨ 核心特性**:
-- 3,570 stars
-- C++
-
-**📊 项目统计**:
-- **⭐ Star数**: 3,570
-- **🔀 Fork数**: 345
-- **👀 Watch数**: 3,570
-- **📝 语言**: C++
-- **💻 技术栈**: C++, C, Python, C#, Shell, CMake
-- **📈 趋势**: 🆕 新上榜项目
-
----
-
-#### 2. [Google_AI_Pro_2Year_ZeroCost_Auto](https://github.com/worldonlyu/Google_AI_Pro_2Year_ZeroCost_Auto) ![Star](https://img.shields.io/github/stars/worldonlyu/Google_AI_Pro_2Year_ZeroCost_Auto?style=social)
-
-**📝 项目简介**: 一个使用Python开发的开源项目：Google_AI_Pro_2Year_ZeroCost_Auto，已获得3,315个star。
+**📝 项目简介**: 一个使用Swift开发的开源项目：iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-safe iOS / iPadOS System Configuration & MobileGestalt Toolbox (Bilingual EN/ZH)，已获得2,168个star。
 
 **✨ 核心特性**:
-- 3,315 stars
-- Python
-
-**📊 项目统计**:
-- **⭐ Star数**: 3,315
-- **🔀 Fork数**: 1,217
-- **👀 Watch数**: 3,315
-- **📝 语言**: Python
-- **💻 技术栈**: Python, HTML, Batchfile
-- **📈 趋势**: 🆕 新上榜项目
-
----
-
-#### 3. [HGhub](https://github.com/Minireel/HGhub) ![Star](https://img.shields.io/github/stars/Minireel/HGhub?style=social)
-
-**📝 项目简介**: 一个使用TypeScript开发的开源项目：YellowFruit third-party client，已获得4,496个star。
-
-**✨ 核心特性**:
-- 4,496 stars
-- TypeScript
-
-**📊 项目统计**:
-- **⭐ Star数**: 4,496
-- **🔀 Fork数**: 1,742
-- **👀 Watch数**: 4,496
-- **📝 语言**: TypeScript
-- **💻 技术栈**: TypeScript, Rust, JavaScript, CSS, Python, HTML
-- **📈 趋势**: 🆕 新上榜项目
-
----
-
-#### 4. [agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) ![Star](https://img.shields.io/github/stars/KKKKhazix/agent-autoloop?style=social)
-
-<img src="./images/2026/week-46/agent-autoloop/1_architecture.svg" alt="agent-autoloop" width="500"/>
-
-**📝 项目简介**: 一个使用TypeScript开发的开源项目：让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。，已获得4,211个star。
-
-**✨ 核心特性**:
-- 4,211 stars
-- TypeScript
-
-**📊 项目统计**:
-- **⭐ Star数**: 4,211
-- **🔀 Fork数**: 765
-- **👀 Watch数**: 4,211
-- **📝 语言**: TypeScript
-- **💻 技术栈**: TypeScript, Shell, PowerShell, JavaScript, Batchfile, ai-agents
-- **📈 趋势**: 🆕 新上榜项目
-
----
-
-#### 5. [sheeridVerify](https://github.com/JenkinWoo/sheeridVerify) ![Star](https://img.shields.io/github/stars/JenkinWoo/sheeridVerify?style=social)
-
-<img src="./images/2026/week-46/sheeridverify/1_badge.svg" alt="sheeridVerify" width="500"/>
-
-**📝 项目简介**: 一个热门的JavaScript开源项目，在GitHub上获得了1,897个star，值得关注。
-
-**✨ 核心特性**:
-- 1,897 stars
-- JavaScript
-
-**📊 项目统计**:
-- **⭐ Star数**: 1,897
-- **🔀 Fork数**: 1,016
-- **👀 Watch数**: 1,897
-- **📝 语言**: JavaScript
-- **💻 技术栈**: JavaScript, CSS, HTML, Node.js
-- **📈 趋势**: 🆕 新上榜项目
-
----
-
-#### 6. [NX2navi](https://github.com/tangerineturtle1/NX2navi) ![Star](https://img.shields.io/github/stars/tangerineturtle1/NX2navi?style=social)
-
-<img src="./images/2026/week-46/nx2navi/1_navi.png" alt="NX2navi" width="500"/>
-
-**📝 项目简介**: 一个热门的C开源项目，在GitHub上获得了1,690个star，值得关注。
-
-**✨ 核心特性**:
-- 1,690 stars
-- C
-
-**📊 项目统计**:
-- **⭐ Star数**: 1,690
-- **🔀 Fork数**: 89
-- **👀 Watch数**: 1,690
-- **📝 语言**: C
-- **💻 技术栈**: C, Python, C++, C#, GLSL, Shell
-- **📈 趋势**: 🆕 新上榜项目
-
----
-
-#### 7. [terminal-mac](https://github.com/govijr/terminal-mac) ![Star](https://img.shields.io/github/stars/govijr/terminal-mac?style=social)
-
-<img src="./images/2026/week-46/terminal-mac/1_orange_img.png" alt="terminal-mac" width="500"/>
-
-**📝 项目简介**: 一个使用Swift开发的开源项目：Entire MacOS running in your terminal.，已获得2,446个star。
-
-**✨ 核心特性**:
-- 2,446 stars
+- 2,168 stars
 - Swift
 
 **📊 项目统计**:
-- **⭐ Star数**: 2,446
-- **🔀 Fork数**: 168
-- **👀 Watch数**: 2,446
+- **⭐ Star数**: 2,168
+- **🔀 Fork数**: 435
+- **👀 Watch数**: 2,168
 - **📝 语言**: Swift
-- **💻 技术栈**: Swift, Shell, C, cli, gui, macos
+- **💻 技术栈**: Swift, Objective-C, Python, Shell, C, Spring
 - **📈 趋势**: 🆕 新上榜项目
 
 ---
 
-#### 8. [cinecode](https://github.com/sarpstar/cinecode) ![Star](https://img.shields.io/github/stars/sarpstar/cinecode?style=social)
+#### 2. [chat-demo](https://github.com/deepseek-ai/chat-demo) ![Star](https://img.shields.io/github/stars/deepseek-ai/chat-demo?style=social)
 
-<img src="./images/2026/week-46/cinecode/1_lockup.png" alt="cinecode" width="500"/>
-
-**📝 项目简介**: 一个使用Python开发的开源项目：Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.，已获得1,751个star。
+**📝 项目简介**: 一个使用TypeScript开发的开源项目：Chat Demo，已获得3,707个star。
 
 **✨ 核心特性**:
-- 1,751 stars
-- Python
-
-**📊 项目统计**:
-- **⭐ Star数**: 1,751
-- **🔀 Fork数**: 311
-- **👀 Watch数**: 1,751
-- **📝 语言**: Python
-- **💻 技术栈**: Python, HTML, JavaScript, Node.js, Redis
-- **📈 趋势**: 🆕 新上榜项目
-
----
-
-#### 9. [sand3d](https://github.com/Sandflow-ai/sand3d) ![Star](https://img.shields.io/github/stars/Sandflow-ai/sand3d?style=social)
-
-<img src="./images/2026/week-46/sand3d/1_sandflow-symbol-black.svg" alt="sand3d" width="500"/>
-
-**📝 项目简介**: 一个使用HTML开发的开源项目：3D modeling in Python, built for LLMs.，已获得1,514个star。
-
-**✨ 核心特性**:
-- 1,514 stars
-- HTML
-
-**📊 项目统计**:
-- **⭐ Star数**: 1,514
-- **🔀 Fork数**: 169
-- **👀 Watch数**: 1,514
-- **📝 语言**: HTML
-- **🌐 官网**: [https://sandflow.ai/sand3d/](https://sandflow.ai/sand3d/)
-- **💻 技术栈**: HTML, Python, CSS, 3d, blender, cad
-- **📈 趋势**: 🆕 新上榜项目
-
----
-
-#### 10. [player](https://github.com/livliv-dev/player) ![Star](https://img.shields.io/github/stars/livliv-dev/player?style=social)
-
-<img src="./images/2026/week-46/player/1_livliv-player-wordmark-2000.png" alt="player" width="500"/>
-
-**📝 项目简介**: 一个使用TypeScript开发的开源项目：A lightweight 2.5D character player for the web, with lip sync and webcam face tracking.，已获得1,366个star。
-
-**✨ 核心特性**:
-- 1,366 stars
+- 3,707 stars
 - TypeScript
 
 **📊 项目统计**:
-- **⭐ Star数**: 1,366
-- **🔀 Fork数**: 145
-- **👀 Watch数**: 1,366
+- **⭐ Star数**: 3,707
+- **🔀 Fork数**: 770
+- **👀 Watch数**: 3,707
 - **📝 语言**: TypeScript
-- **🌐 官网**: [https://livliv-dev.github.io/player/](https://livliv-dev.github.io/player/)
-- **💻 技术栈**: TypeScript, HTML, JavaScript, avatar, character, face-tracking
+- **🌐 官网**: [https://deepseek-ai.github.io/chat-demo/](https://deepseek-ai.github.io/chat-demo/)
+- **💻 技术栈**: TypeScript, CSS, HTML, Node.js
+- **📈 趋势**: 🆕 新上榜项目
+
+---
+
+#### 3. [blender-ai-mcp-addon](https://github.com/hitkeeen/blender-ai-mcp-addon) ![Star](https://img.shields.io/github/stars/hitkeeen/blender-ai-mcp-addon?style=social)
+
+<img src="./images/2026/week-47/blender-ai-mcp-addon/1_studio.png" alt="blender-ai-mcp-addon" width="500"/>
+
+**📝 项目简介**: 一个使用Unknown开发的开源项目：AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.，已获得1,872个star。
+
+**✨ 核心特性**:
+- 1,872 stars
+- Unknown
+
+**📊 项目统计**:
+- **⭐ Star数**: 1,872
+- **🔀 Fork数**: 51
+- **👀 Watch数**: 1,872
+- **📝 语言**: Unknown
+- **💻 技术栈**: ai-agents, ai-assistant, blender, blender-addon, blender-ai, blender-automation
+- **📈 趋势**: 🆕 新上榜项目
+
+---
+
+#### 4. [yogurt](https://github.com/FrigadeHQ/yogurt) ![Star](https://img.shields.io/github/stars/FrigadeHQ/yogurt?style=social)
+
+<img src="./images/2026/week-47/yogurt/1_readme-header.svg" alt="yogurt" width="500"/>
+
+**📝 项目简介**: 一个使用TypeScript开发的开源项目：Private AI meeting notes that stay on your computer. A free, open-source alternative to Granola for Mac, Windows and Linux.，已获得1,734个star。
+
+**✨ 核心特性**:
+- 1,734 stars
+- TypeScript
+
+**📊 项目统计**:
+- **⭐ Star数**: 1,734
+- **🔀 Fork数**: 99
+- **👀 Watch数**: 1,734
+- **📝 语言**: TypeScript
+- **🌐 官网**: [https://yogurt.so](https://yogurt.so)
+- **💻 技术栈**: TypeScript, CSS, Rust, JavaScript, Swift, HTML
+- **📈 趋势**: 🆕 新上榜项目
+
+---
+
+#### 5. [ANR](https://github.com/apex-compute/ANR) ![Star](https://img.shields.io/github/stars/apex-compute/ANR?style=social)
+
+<img src="./images/2026/week-47/anr/1_apex-logo-black.svg" alt="ANR" width="500"/>
+
+**📝 项目简介**: 一个使用C++开发的开源项目：Apex Neural Rendering (ANR) by Apex Compute，已获得2,317个star。
+
+**✨ 核心特性**:
+- 2,317 stars
+- C++
+
+**📊 项目统计**:
+- **⭐ Star数**: 2,317
+- **🔀 Fork数**: 49
+- **👀 Watch数**: 2,317
+- **📝 语言**: C++
+- **🌐 官网**: [https://apexcompute.com/neural-rendering](https://apexcompute.com/neural-rendering)
+- **💻 技术栈**: C++, Starlark, Slang, Python, PowerShell, Shell
+- **📈 趋势**: 🆕 新上榜项目
+
+---
+
+#### 6. [supermimic](https://github.com/HybridRobotics/supermimic) ![Star](https://img.shields.io/github/stars/HybridRobotics/supermimic?style=social)
+
+**📝 项目简介**: 一个使用Python开发的开源项目：Humanoid whole-body motion tracking with one differentiable world model.，已获得1,627个star。
+
+**✨ 核心特性**:
+- 1,627 stars
+- Python
+
+**📊 项目统计**:
+- **⭐ Star数**: 1,627
+- **🔀 Fork数**: 114
+- **👀 Watch数**: 1,627
+- **📝 语言**: Python
+- **🌐 官网**: [https://supermimic.github.io](https://supermimic.github.io)
+- **💻 技术栈**: Python
+- **📈 趋势**: 🆕 新上榜项目
+
+---
+
+#### 7. [muse-protocol](https://github.com/duwqijlk/muse-protocol) ![Star](https://img.shields.io/github/stars/duwqijlk/muse-protocol?style=social)
+
+**📝 项目简介**: 一个使用Python开发的开源项目：muse.ai 注册与邀请码兑换协议研究（纯 HTTP Python 实现），已获得1,246个star。
+
+**✨ 核心特性**:
+- 1,246 stars
+- Python
+
+**📊 项目统计**:
+- **⭐ Star数**: 1,246
+- **🔀 Fork数**: 517
+- **👀 Watch数**: 1,246
+- **📝 语言**: Python
+- **💻 技术栈**: Python
+- **📈 趋势**: 🆕 新上榜项目
+
+---
+
+#### 8. [abyssal-garden](https://github.com/Noniv/abyssal-garden) ![Star](https://img.shields.io/github/stars/Noniv/abyssal-garden?style=social)
+
+<img src="./images/2026/week-47/abyssal-garden/1_whale-fluke.jpg" alt="abyssal-garden" width="500"/>
+
+**📝 项目简介**: 一个使用JavaScript开发的开源项目：A dreamy underwater world you can swim through in your browser: swaying kelp forests, sunbeams, a sunken ship and manta rays. Everything is generated by code with WebGPU (no images, models or sound files), all in a single 97 KB HTML file.，已获得1,298个star。
+
+**✨ 核心特性**:
+- 1,298 stars
+- JavaScript
+
+**📊 项目统计**:
+- **⭐ Star数**: 1,298
+- **🔀 Fork数**: 200
+- **👀 Watch数**: 1,298
+- **📝 语言**: JavaScript
+- **🌐 官网**: [https://noniv.github.io/abyssal-garden/](https://noniv.github.io/abyssal-garden/)
+- **💻 技术栈**: JavaScript, HTML, Node.js
+- **📈 趋势**: 🆕 新上榜项目
+
+---
+
+#### 9. [TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner) ![Star](https://img.shields.io/github/stars/Eynnzerr/TelemetryCleaner?style=social)
+
+<img src="./images/2026/week-47/telemetrycleaner/1_home.png" alt="TelemetryCleaner" width="500"/>
+
+**📝 项目简介**: 一个使用Kotlin开发的开源项目：基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块，已获得1,196个star。
+
+**✨ 核心特性**:
+- 1,196 stars
+- Kotlin
+
+**📊 项目统计**:
+- **⭐ Star数**: 1,196
+- **🔀 Fork数**: 100
+- **👀 Watch数**: 1,196
+- **📝 语言**: Kotlin
+- **💻 技术栈**: Kotlin, Java
+- **📈 趋势**: 🆕 新上榜项目
+
+---
+
+#### 10. [FFmpeg-GUI-Editor-Windows](https://github.com/DevedevT/FFmpeg-GUI-Editor-Windows) ![Star](https://img.shields.io/github/stars/DevedevT/FFmpeg-GUI-Editor-Windows?style=social)
+
+<img src="./images/2026/week-47/ffmpeg-gui-editor-windows/1_guide.png" alt="FFmpeg-GUI-Editor-Windows" width="500"/>
+
+**📝 项目简介**: 一个使用Visual Basic .NET开发的开源项目：Lightweight portable FFmpeg GUI & lossless video trimmer for Windows (ready-to-use .exe). Supports English, Russian, Chinese, German, French & Italian.，已获得1,233个star。
+
+**✨ 核心特性**:
+- 1,233 stars
+- Visual Basic .NET
+
+**📊 项目统计**:
+- **⭐ Star数**: 1,233
+- **🔀 Fork数**: 4
+- **👀 Watch数**: 1,233
+- **📝 语言**: Visual Basic .NET
+- **💻 技术栈**: Visual Basic .NET, Batchfile, converter, ffmpeg, ffmpeg-command, ffmpeg-gui
 - **📈 趋势**: 🆕 新上榜项目
 
 ---
@@ -241,21 +242,21 @@
 ### 📈 本周统计
 
 **🔥 热门语言**:
-1. **TypeScript** (3 个项目)
+1. **TypeScript** (2 个项目)
 2. **Python** (2 个项目)
-3. **C++** (1 个项目)
-4. **JavaScript** (1 个项目)
-5. **C** (1 个项目)
+3. **Swift** (1 个项目)
+4. **Unknown** (1 个项目)
+5. **C++** (1 个项目)
 
 **🏷️ 热门话题**:
-1. cli (2)
-2. android (1)
-3. drama (1)
-4. free (1)
-5. movie-web-app (1)
-6. reels (1)
-7. windows (1)
-8. ai-agents (1)
+1. mcp (2)
+2. windows (2)
+3. ai-agents (1)
+4. ai-assistant (1)
+5. blender (1)
+6. blender-addon (1)
+7. blender-ai (1)
+8. blender-automation (1)
 
 
 <!-- TRENDING-END -->
@@ -265,6 +266,7 @@
 <!-- HISTORY-START -->
 | 时间 | 周期 | 项目数 | 链接 |
 |------|------|--------|------|
+| 11-21 | 2026年第47周 | 10 个 | [查看详情](./archives/2026/week-47/report.md) |
 | 11-14 | 2026年第46周 | 10 个 | [查看详情](./archives/2026/week-46/report.md) |
 | 11-07 | 2026年第45周 | 10 个 | [查看详情](./archives/2026/week-45/report.md) |
 | 10-31 | 2026年第44周 | 10 个 | [查看详情](./archives/2026/week-44/report.md) |
@@ -284,7 +286,6 @@
 | 07-25 | 2026年第30周 | 10 个 | [查看详情](./archives/2026/week-30/report.md) |
 | 07-18 | 2026年第29周 | 10 个 | [查看详情](./archives/2026/week-29/report.md) |
 | 07-11 | 2026年第28周 | 10 个 | [查看详情](./archives/2026/week-28/report.md) |
-| 07-04 | 2026年第27周 | 10 个 | [查看详情](./archives/2026/week-27/report.md) |
 
 [查看完整历史数据](./archives/)
 <!-- HISTORY-END -->
