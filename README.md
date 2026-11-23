@@ -18,223 +18,224 @@
 ## 📈 本周排行榜
 
 <!-- TRENDING-START -->
-### GitHub趋势排行榜 - 2026年第47周
+### GitHub趋势排行榜 - 2026年第48周
 
-**📅 统计周期**: 2026-11-15 ~ 2026-11-21  
+**📅 统计周期**: 2026-11-22 ~ 2026-11-28  
 **📊 项目总数**: 10 个  
-**⭐ 总Star数**: 18,398  
-**🔄 更新时间**: 2026-11-21 23:59:59  
+**⭐ 总Star数**: 32,278  
+**🔄 更新时间**: 2026-11-28 23:59:59  
 
 | 排名 | 项目 | 描述 | Star | Fork | 语言 | 趋势 |
 |------|------|------|------|------|------|------|
-| 1 | [Erosion-CN](https://github.com/Kianuni/Erosion-CN) | 一个使用Swift开发的开源项目：iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（中... | 2,168 | 435 | Swift | 🆕 |
-| 2 | [chat-demo](https://github.com/deepseek-ai/chat-demo) | 一个使用TypeScript开发的开源项目：Chat Demo，已获得3,707个star。 | 3,707 | 770 | TypeScript | 🆕 |
-| 3 | [blender-ai-mcp-addon](https://github.com/hitkeeen/blender-ai-mcp-addon) | 一个使用Unknown开发的开源项目：AI assistant and MCP server for Blende... | 1,872 | 51 | Unknown | 🆕 |
-| 4 | [yogurt](https://github.com/FrigadeHQ/yogurt) | 一个使用TypeScript开发的开源项目：Private AI meeting notes that stay ... | 1,734 | 99 | TypeScript | 🆕 |
-| 5 | [ANR](https://github.com/apex-compute/ANR) | 一个使用C++开发的开源项目：Apex Neural Rendering (ANR) by Apex Comput... | 2,317 | 49 | C++ | 🆕 |
-| 6 | [supermimic](https://github.com/HybridRobotics/supermimic) | 一个使用Python开发的开源项目：Humanoid whole-body motion tracking wit... | 1,627 | 114 | Python | 🆕 |
-| 7 | [muse-protocol](https://github.com/duwqijlk/muse-protocol) | 一个使用Python开发的开源项目：muse.ai 注册与邀请码兑换协议研究（纯 HTTP Python 实现），... | 1,246 | 517 | Python | 🆕 |
-| 8 | [abyssal-garden](https://github.com/Noniv/abyssal-garden) | 一个使用JavaScript开发的开源项目：A dreamy underwater world you can s... | 1,298 | 200 | JavaScript | 🆕 |
-| 9 | [TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner) | 一个使用Kotlin开发的开源项目：基于 Shizuku 免 Root 清除国产安卓 SystemHelper、R... | 1,196 | 100 | Kotlin | 🆕 |
-| 10 | [FFmpeg-GUI-Editor-Windows](https://github.com/DevedevT/FFmpeg-GUI-Editor-Windows) | 一个使用Visual Basic .NET开发的开源项目：Lightweight portable FFmpeg ... | 1,233 | 4 | Visual Basic .NET | 🆕 |
+| 1 | [Leonida](https://github.com/ItsNotRexed/Leonida) | 一个使用Python开发的开源项目：Leonida Is A Native PC Recompilation Of... | 18,392 | 1,559 | Python | 🆕 |
+| 2 | [blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon) | 一个使用Unknown开发的开源项目：AI assistant and MCP server for Blende... | 2,760 | 39 | Unknown | 🆕 |
+| 3 | [xbox-emulator](https://github.com/omonkeyz/xbox-emulator) | 一个使用Rust开发的开源项目：Progress notes for running Xbox Series X|... | 1,457 | 89 | Rust | 🆕 |
+| 4 | [Xbox2Windows](https://github.com/R0Y00/Xbox2Windows) | 一个使用Python开发的开源项目：GTA VI static recompilation research fo... | 1,382 | 136 | Python | 🆕 |
+| 5 | [WinRust](https://github.com/Lemxy/WinRust) | 一个使用Rust开发的开源项目：Windows shell replacement in Rust: taskba... | 1,307 | 74 | Rust | 🆕 |
+| 6 | [riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) | 一个使用Lean开发的开源项目：Independent Comparator setup for the Lean... | 717 | 192 | Lean | 🆕 |
+| 7 | [neonclipping](https://github.com/iamajmeena/neonclipping) | 一个使用Python开发的开源项目：Paste a link, get captioned 9:16 clips ... | 2,212 | 133 | Python | 🆕 |
+| 8 | [fast-anything](https://github.com/EL4CTEO/fast-anything) | 一个使用Rust开发的开源项目：Don't rewrite it in Rust. Rewrite the 5% ... | 2,541 | 158 | Rust | 🆕 |
+| 9 | [nospeaker](https://github.com/os6/nospeaker) | 一个使用Swift开发的开源项目：make your macbook's trackpad talk using ... | 806 | 45 | Swift | 🆕 |
+| 10 | [xnulinux](https://github.com/AFK-surf/xnulinux) | 一个使用Objective-C++开发的开源项目：XNU as a loadable kernel module ... | 704 | 24 | Objective-C++ | 🆕 |
 
 ### 🔥 详细介绍
 
-#### 1. [Erosion-CN](https://github.com/Kianuni/Erosion-CN) ![Star](https://img.shields.io/github/stars/Kianuni/Erosion-CN?style=social)
+#### 1. [Leonida](https://github.com/ItsNotRexed/Leonida) ![Star](https://img.shields.io/github/stars/ItsNotRexed/Leonida?style=social)
 
-<img src="./images/2026/week-47/erosion-cn/1_previewicon.png" alt="Erosion-CN" width="500"/>
+<img src="./images/2026/week-48/leonida/1_logo.png" alt="Leonida" width="500"/>
 
-**📝 项目简介**: 一个使用Swift开发的开源项目：iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-safe iOS / iPadOS System Configuration & MobileGestalt Toolbox (Bilingual EN/ZH)，已获得2,168个star。
+**📝 项目简介**: 一个使用Python开发的开源项目：Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6，已获得18,392个star。
 
 **✨ 核心特性**:
-- 2,168 stars
-- Swift
+- 18,392 stars
+- Python
 
 **📊 项目统计**:
-- **⭐ Star数**: 2,168
-- **🔀 Fork数**: 435
-- **👀 Watch数**: 2,168
-- **📝 语言**: Swift
-- **💻 技术栈**: Swift, Objective-C, Python, Shell, C, Spring
+- **⭐ Star数**: 18,392
+- **🔀 Fork数**: 1,559
+- **👀 Watch数**: 18,392
+- **📝 语言**: Python
+- **💻 技术栈**: Python, C++, Assembly, CMake, HTML, C#
 - **📈 趋势**: 🆕 新上榜项目
 
 ---
 
-#### 2. [chat-demo](https://github.com/deepseek-ai/chat-demo) ![Star](https://img.shields.io/github/stars/deepseek-ai/chat-demo?style=social)
+#### 2. [blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon) ![Star](https://img.shields.io/github/stars/bookwjitchieni1986/blender-ai-mcp-addon?style=social)
 
-**📝 项目简介**: 一个使用TypeScript开发的开源项目：Chat Demo，已获得3,707个star。
+<img src="./images/2026/week-48/blender-ai-mcp-addon/1_studio.png" alt="blender-ai-mcp-addon" width="500"/>
 
-**✨ 核心特性**:
-- 3,707 stars
-- TypeScript
-
-**📊 项目统计**:
-- **⭐ Star数**: 3,707
-- **🔀 Fork数**: 770
-- **👀 Watch数**: 3,707
-- **📝 语言**: TypeScript
-- **🌐 官网**: [https://deepseek-ai.github.io/chat-demo/](https://deepseek-ai.github.io/chat-demo/)
-- **💻 技术栈**: TypeScript, CSS, HTML, Node.js
-- **📈 趋势**: 🆕 新上榜项目
-
----
-
-#### 3. [blender-ai-mcp-addon](https://github.com/hitkeeen/blender-ai-mcp-addon) ![Star](https://img.shields.io/github/stars/hitkeeen/blender-ai-mcp-addon?style=social)
-
-<img src="./images/2026/week-47/blender-ai-mcp-addon/1_studio.png" alt="blender-ai-mcp-addon" width="500"/>
-
-**📝 项目简介**: 一个使用Unknown开发的开源项目：AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.，已获得1,872个star。
+**📝 项目简介**: 一个使用Unknown开发的开源项目：AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.，已获得2,760个star。
 
 **✨ 核心特性**:
-- 1,872 stars
+- 2,760 stars
 - Unknown
 
 **📊 项目统计**:
-- **⭐ Star数**: 1,872
-- **🔀 Fork数**: 51
-- **👀 Watch数**: 1,872
+- **⭐ Star数**: 2,760
+- **🔀 Fork数**: 39
+- **👀 Watch数**: 2,760
 - **📝 语言**: Unknown
 - **💻 技术栈**: ai-agents, ai-assistant, blender, blender-addon, blender-ai, blender-automation
 - **📈 趋势**: 🆕 新上榜项目
 
 ---
 
-#### 4. [yogurt](https://github.com/FrigadeHQ/yogurt) ![Star](https://img.shields.io/github/stars/FrigadeHQ/yogurt?style=social)
+#### 3. [xbox-emulator](https://github.com/omonkeyz/xbox-emulator) ![Star](https://img.shields.io/github/stars/omonkeyz/xbox-emulator?style=social)
 
-<img src="./images/2026/week-47/yogurt/1_readme-header.svg" alt="yogurt" width="500"/>
+<img src="./images/2026/week-48/xbox-emulator/1_badge-imports.svg" alt="xbox-emulator" width="500"/>
 
-**📝 项目简介**: 一个使用TypeScript开发的开源项目：Private AI meeting notes that stay on your computer. A free, open-source alternative to Granola for Mac, Windows and Linux.，已获得1,734个star。
+**📝 项目简介**: 一个使用Rust开发的开源项目：Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)，已获得1,457个star。
 
 **✨ 核心特性**:
-- 1,734 stars
-- TypeScript
+- 1,457 stars
+- Rust
 
 **📊 项目统计**:
-- **⭐ Star数**: 1,734
-- **🔀 Fork数**: 99
-- **👀 Watch数**: 1,734
-- **📝 语言**: TypeScript
-- **🌐 官网**: [https://yogurt.so](https://yogurt.so)
-- **💻 技术栈**: TypeScript, CSS, Rust, JavaScript, Swift, HTML
+- **⭐ Star数**: 1,457
+- **🔀 Fork数**: 89
+- **👀 Watch数**: 1,457
+- **📝 语言**: Rust
+- **💻 技术栈**: Rust, Python, PowerShell, C++, C, Shell
 - **📈 趋势**: 🆕 新上榜项目
 
 ---
 
-#### 5. [ANR](https://github.com/apex-compute/ANR) ![Star](https://img.shields.io/github/stars/apex-compute/ANR?style=social)
+#### 4. [Xbox2Windows](https://github.com/R0Y00/Xbox2Windows) ![Star](https://img.shields.io/github/stars/R0Y00/Xbox2Windows?style=social)
 
-<img src="./images/2026/week-47/anr/1_apex-logo-black.svg" alt="ANR" width="500"/>
+<img src="./images/2026/week-48/xbox2windows/1_dashboard.svg" alt="Xbox2Windows" width="500"/>
 
-**📝 项目简介**: 一个使用C++开发的开源项目：Apex Neural Rendering (ANR) by Apex Compute，已获得2,317个star。
-
-**✨ 核心特性**:
-- 2,317 stars
-- C++
-
-**📊 项目统计**:
-- **⭐ Star数**: 2,317
-- **🔀 Fork数**: 49
-- **👀 Watch数**: 2,317
-- **📝 语言**: C++
-- **🌐 官网**: [https://apexcompute.com/neural-rendering](https://apexcompute.com/neural-rendering)
-- **💻 技术栈**: C++, Starlark, Slang, Python, PowerShell, Shell
-- **📈 趋势**: 🆕 新上榜项目
-
----
-
-#### 6. [supermimic](https://github.com/HybridRobotics/supermimic) ![Star](https://img.shields.io/github/stars/HybridRobotics/supermimic?style=social)
-
-**📝 项目简介**: 一个使用Python开发的开源项目：Humanoid whole-body motion tracking with one differentiable world model.，已获得1,627个star。
+**📝 项目简介**: 一个使用Python开发的开源项目：GTA VI static recompilation research for x64 Windows. Source-built EXEs run on Windows, and two translated pixel shaders match reference outputs on hardware and WARP. Full-game startup is unverified.，已获得1,382个star。
 
 **✨ 核心特性**:
-- 1,627 stars
+- 1,382 stars
 - Python
 
 **📊 项目统计**:
-- **⭐ Star数**: 1,627
-- **🔀 Fork数**: 114
-- **👀 Watch数**: 1,627
+- **⭐ Star数**: 1,382
+- **🔀 Fork数**: 136
+- **👀 Watch数**: 1,382
 - **📝 语言**: Python
-- **🌐 官网**: [https://supermimic.github.io](https://supermimic.github.io)
-- **💻 技术栈**: Python
+- **💻 技术栈**: Python, C++, Assembly, CMake, HLSL, C
 - **📈 趋势**: 🆕 新上榜项目
 
 ---
 
-#### 7. [muse-protocol](https://github.com/duwqijlk/muse-protocol) ![Star](https://img.shields.io/github/stars/duwqijlk/muse-protocol?style=social)
+#### 5. [WinRust](https://github.com/Lemxy/WinRust) ![Star](https://img.shields.io/github/stars/Lemxy/WinRust?style=social)
 
-**📝 项目简介**: 一个使用Python开发的开源项目：muse.ai 注册与邀请码兑换协议研究（纯 HTTP Python 实现），已获得1,246个star。
+<img src="./images/2026/week-48/winrust/1_taskbar.webp" alt="WinRust" width="500"/>
+
+**📝 项目简介**: 一个使用Rust开发的开源项目：Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.，已获得1,307个star。
 
 **✨ 核心特性**:
-- 1,246 stars
+- 1,307 stars
+- Rust
+
+**📊 项目统计**:
+- **⭐ Star数**: 1,307
+- **🔀 Fork数**: 74
+- **👀 Watch数**: 1,307
+- **📝 语言**: Rust
+- **💻 技术栈**: Rust, JavaScript, PowerShell, Python
+- **📈 趋势**: 🆕 新上榜项目
+
+---
+
+#### 6. [riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) ![Star](https://img.shields.io/github/stars/leanprover-community/riemann-hypothesis?style=social)
+
+<img src="./images/2026/week-48/riemann-hypothesis/1_badge.svg" alt="riemann-hypothesis" width="500"/>
+
+**📝 项目简介**: 一个使用Lean开发的开源项目：Independent Comparator setup for the Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20)，已获得717个star。
+
+**✨ 核心特性**:
+- 717 stars
+- Lean
+
+**📊 项目统计**:
+- **⭐ Star数**: 717
+- **🔀 Fork数**: 192
+- **👀 Watch数**: 717
+- **📝 语言**: Lean
+- **💻 技术栈**: Lean, Python, Shell
+- **📈 趋势**: 🆕 新上榜项目
+
+---
+
+#### 7. [neonclipping](https://github.com/iamajmeena/neonclipping) ![Star](https://img.shields.io/github/stars/iamajmeena/neonclipping?style=social)
+
+<img src="./images/2026/week-48/neonclipping/1_demo.gif" alt="neonclipping" width="500"/>
+
+**📝 项目简介**: 一个使用Python开发的开源项目：Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).，已获得2,212个star。
+
+**✨ 核心特性**:
+- 2,212 stars
 - Python
 
 **📊 项目统计**:
-- **⭐ Star数**: 1,246
-- **🔀 Fork数**: 517
-- **👀 Watch数**: 1,246
+- **⭐ Star数**: 2,212
+- **🔀 Fork数**: 133
+- **👀 Watch数**: 2,212
 - **📝 语言**: Python
-- **💻 技术栈**: Python
+- **💻 技术栈**: Python, JavaScript, HTML, PowerShell, Shell, Batchfile
 - **📈 趋势**: 🆕 新上榜项目
 
 ---
 
-#### 8. [abyssal-garden](https://github.com/Noniv/abyssal-garden) ![Star](https://img.shields.io/github/stars/Noniv/abyssal-garden?style=social)
+#### 8. [fast-anything](https://github.com/EL4CTEO/fast-anything) ![Star](https://img.shields.io/github/stars/EL4CTEO/fast-anything?style=social)
 
-<img src="./images/2026/week-47/abyssal-garden/1_whale-fluke.jpg" alt="abyssal-garden" width="500"/>
+<img src="./images/2026/week-48/fast-anything/1_wordmark.png" alt="fast-anything" width="500"/>
 
-**📝 项目简介**: 一个使用JavaScript开发的开源项目：A dreamy underwater world you can swim through in your browser: swaying kelp forests, sunbeams, a sunken ship and manta rays. Everything is generated by code with WebGPU (no images, models or sound files), all in a single 97 KB HTML file.，已获得1,298个star。
+**📝 项目简介**: 一个使用Rust开发的开源项目：Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.，已获得2,541个star。
 
 **✨ 核心特性**:
-- 1,298 stars
-- JavaScript
+- 2,541 stars
+- Rust
 
 **📊 项目统计**:
-- **⭐ Star数**: 1,298
-- **🔀 Fork数**: 200
-- **👀 Watch数**: 1,298
-- **📝 语言**: JavaScript
-- **🌐 官网**: [https://noniv.github.io/abyssal-garden/](https://noniv.github.io/abyssal-garden/)
-- **💻 技术栈**: JavaScript, HTML, Node.js
+- **⭐ Star数**: 2,541
+- **🔀 Fork数**: 158
+- **👀 Watch数**: 2,541
+- **📝 语言**: Rust
+- **🌐 官网**: [https://www.npmjs.com/package/@el4cteo/fast-anything](https://www.npmjs.com/package/@el4cteo/fast-anything)
+- **💻 技术栈**: Rust, Python, JavaScript, C#, Java, R
 - **📈 趋势**: 🆕 新上榜项目
 
 ---
 
-#### 9. [TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner) ![Star](https://img.shields.io/github/stars/Eynnzerr/TelemetryCleaner?style=social)
+#### 9. [nospeaker](https://github.com/os6/nospeaker) ![Star](https://img.shields.io/github/stars/os6/nospeaker?style=social)
 
-<img src="./images/2026/week-47/telemetrycleaner/1_home.png" alt="TelemetryCleaner" width="500"/>
-
-**📝 项目简介**: 一个使用Kotlin开发的开源项目：基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块，已获得1,196个star。
+**📝 项目简介**: 一个使用Swift开发的开源项目：make your macbook's trackpad talk using its haptic motor，已获得806个star。
 
 **✨ 核心特性**:
-- 1,196 stars
-- Kotlin
+- 806 stars
+- Swift
 
 **📊 项目统计**:
-- **⭐ Star数**: 1,196
-- **🔀 Fork数**: 100
-- **👀 Watch数**: 1,196
-- **📝 语言**: Kotlin
-- **💻 技术栈**: Kotlin, Java
+- **⭐ Star数**: 806
+- **🔀 Fork数**: 45
+- **👀 Watch数**: 806
+- **📝 语言**: Swift
+- **🌐 官网**: [https://x.com/codycollier](https://x.com/codycollier)
+- **💻 技术栈**: Swift, Shell, haptics, macos, swift, trackpad
 - **📈 趋势**: 🆕 新上榜项目
 
 ---
 
-#### 10. [FFmpeg-GUI-Editor-Windows](https://github.com/DevedevT/FFmpeg-GUI-Editor-Windows) ![Star](https://img.shields.io/github/stars/DevedevT/FFmpeg-GUI-Editor-Windows?style=social)
+#### 10. [xnulinux](https://github.com/AFK-surf/xnulinux) ![Star](https://img.shields.io/github/stars/AFK-surf/xnulinux?style=social)
 
-<img src="./images/2026/week-47/ffmpeg-gui-editor-windows/1_guide.png" alt="FFmpeg-GUI-Editor-Windows" width="500"/>
+<img src="./images/2026/week-48/xnulinux/1_macos-and-linux.jpg" alt="xnulinux" width="500"/>
 
-**📝 项目简介**: 一个使用Visual Basic .NET开发的开源项目：Lightweight portable FFmpeg GUI & lossless video trimmer for Windows (ready-to-use .exe). Supports English, Russian, Chinese, German, French & Italian.，已获得1,233个star。
+**📝 项目简介**: 一个使用Objective-C++开发的开源项目：XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)，已获得704个star。
 
 **✨ 核心特性**:
-- 1,233 stars
-- Visual Basic .NET
+- 704 stars
+- Objective-C++
 
 **📊 项目统计**:
-- **⭐ Star数**: 1,233
-- **🔀 Fork数**: 4
-- **👀 Watch数**: 1,233
-- **📝 语言**: Visual Basic .NET
-- **💻 技术栈**: Visual Basic .NET, Batchfile, converter, ffmpeg, ffmpeg-command, ffmpeg-gui
+- **⭐ Star数**: 704
+- **🔀 Fork数**: 24
+- **👀 Watch数**: 704
+- **📝 语言**: Objective-C++
+- **💻 技术栈**: Objective-C++, C, C++, Rust, Shell, Python
 - **📈 趋势**: 🆕 新上榜项目
 
 ---
@@ -242,21 +243,21 @@
 ### 📈 本周统计
 
 **🔥 热门语言**:
-1. **TypeScript** (2 个项目)
-2. **Python** (2 个项目)
-3. **Swift** (1 个项目)
-4. **Unknown** (1 个项目)
-5. **C++** (1 个项目)
+1. **Python** (3 个项目)
+2. **Rust** (3 个项目)
+3. **Unknown** (1 个项目)
+4. **Lean** (1 个项目)
+5. **Swift** (1 个项目)
 
 **🏷️ 热门话题**:
-1. mcp (2)
-2. windows (2)
-3. ai-agents (1)
-4. ai-assistant (1)
-5. blender (1)
-6. blender-addon (1)
-7. blender-ai (1)
-8. blender-automation (1)
+1. ai-agents (2)
+2. mcp (2)
+3. mcp-server (2)
+4. ollama (2)
+5. ai-assistant (1)
+6. blender (1)
+7. blender-addon (1)
+8. blender-ai (1)
 
 
 <!-- TRENDING-END -->
@@ -266,6 +267,7 @@
 <!-- HISTORY-START -->
 | 时间 | 周期 | 项目数 | 链接 |
 |------|------|--------|------|
+| 11-28 | 2026年第48周 | 10 个 | [查看详情](./archives/2026/week-48/report.md) |
 | 11-21 | 2026年第47周 | 10 个 | [查看详情](./archives/2026/week-47/report.md) |
 | 11-14 | 2026年第46周 | 10 个 | [查看详情](./archives/2026/week-46/report.md) |
 | 11-07 | 2026年第45周 | 10 个 | [查看详情](./archives/2026/week-45/report.md) |
@@ -285,7 +287,6 @@
 | 08-01 | 2026年第31周 | 10 个 | [查看详情](./archives/2026/week-31/report.md) |
 | 07-25 | 2026年第30周 | 10 个 | [查看详情](./archives/2026/week-30/report.md) |
 | 07-18 | 2026年第29周 | 10 个 | [查看详情](./archives/2026/week-29/report.md) |
-| 07-11 | 2026年第28周 | 10 个 | [查看详情](./archives/2026/week-28/report.md) |
 
 [查看完整历史数据](./archives/)
 <!-- HISTORY-END -->

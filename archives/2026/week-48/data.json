@@ -1,0 +1,981 @@
+{
+  "metadata": {
+    "report_title": "GitHub趋势排行榜 - 2026年第48周",
+    "year": 2026,
+    "week": 48,
+    "week_range": {
+      "start": "2026-11-22",
+      "end": "2026-11-28"
+    },
+    "total_repositories": 10,
+    "generation_date": "2026-11-28 23:59:59",
+    "next_update": "2026-12-05"
+  },
+  "repositories": [
+    {
+      "rank": 1,
+      "name": "Leonida",
+      "full_name": "ItsNotRexed/Leonida",
+      "owner": "ItsNotRexed",
+      "avatar_url": "https://avatars.githubusercontent.com/u/300290919?v=4",
+      "stars": 18392,
+      "forks": 1559,
+      "issues": 1983,
+      "watchers": 18392,
+      "description": "Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6",
+      "homepage": "",
+      "clone_url": "https://github.com/ItsNotRexed/Leonida.git",
+      "ssh_url": "git@github.com:ItsNotRexed/Leonida.git",
+      "html_url": "https://github.com/ItsNotRexed/Leonida",
+      "language": "Python",
+      "primary_language": "Python",
+      "languages": {
+        "Python": 19339351,
+        "C++": 7427640,
+        "Assembly": 769344,
+        "CMake": 172720,
+        "HTML": 88092,
+        "C#": 42873,
+        "JavaScript": 37962,
+        "PowerShell": 34815,
+        "C": 21431,
+        "ImHex Pattern Language": 12175,
+        "GLSL": 9492,
+        "Rust": 8370,
+        "Batchfile": 1923,
+        "HLSL": 1620
+      },
+      "tech_stack": [
+        "Python",
+        "C++",
+        "Assembly",
+        "CMake",
+        "HTML",
+        "C#",
+        "JavaScript",
+        "PowerShell"
+      ],
+      "topics": [],
+      "created_at": "2026-11-20T20:07:13Z",
+      "updated_at": "2026-11-23T10:34:39Z",
+      "pushed_at": "2026-11-23T06:20:06Z",
+      "ai_summary": {
+        "summary": "一个使用Python开发的开源项目：Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6，已获得18,392个star。",
+        "highlights": [
+          "18,392 stars",
+          "Python"
+        ],
+        "tech_summary": "Python",
+        "use_case": "开发工具",
+        "source": "fallback"
+      },
+      "images": {
+        "total_count": 1,
+        "image_list": [
+          {
+            "filename": "1_logo.png",
+            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/leonida/1_logo.png",
+            "size": 447307,
+            "content_type": "image/png",
+            "downloaded_at": "2026-11-23T10:35:13.456Z",
+            "original_url": "assets/logo.png",
+            "absolute_url": "https://raw.githubusercontent.com/ItsNotRexed/Leonida/main/assets/logo.png"
+          }
+        ],
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/leonida",
+        "representative_image": {
+          "filename": "1_logo.png",
+          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/leonida/1_logo.png",
+          "size": 447307,
+          "content_type": "image/png",
+          "downloaded_at": "2026-11-23T10:35:13.456Z",
+          "original_url": "assets/logo.png",
+          "absolute_url": "https://raw.githubusercontent.com/ItsNotRexed/Leonida/main/assets/logo.png"
+        }
+      },
+      "activity_score": 100,
+      "popularity_score": 86,
+      "freshness_score": 100,
+      "overall_score": 93,
+      "trend": {
+        "status": "new",
+        "star_change": 0,
+        "rank_change": 0,
+        "is_new": true
+      }
+    },
+    {
+      "rank": 2,
+      "name": "blender-ai-mcp-addon",
+      "full_name": "bookwjitchieni1986/blender-ai-mcp-addon",
+      "owner": "bookwjitchieni1986",
+      "avatar_url": "https://avatars.githubusercontent.com/u/356367752?v=4",
+      "stars": 2760,
+      "forks": 39,
+      "issues": 61,
+      "watchers": 2760,
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "homepage": null,
+      "clone_url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon.git",
+      "ssh_url": "git@github.com:bookwjitchieni1986/blender-ai-mcp-addon.git",
+      "html_url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon",
+      "language": null,
+      "primary_language": "Unknown",
+      "languages": {},
+      "tech_stack": [
+        "ai-agents",
+        "ai-assistant",
+        "blender",
+        "blender-addon",
+        "blender-ai",
+        "blender-automation",
+        "blender-mcp",
+        "blender-plugin"
+      ],
+      "topics": [
+        "ai-agents",
+        "ai-assistant",
+        "blender",
+        "blender-addon",
+        "blender-ai",
+        "blender-automation",
+        "blender-mcp",
+        "blender-plugin",
+        "blender-scripting",
+        "bpy",
+        "chatgpt",
+        "claude",
+        "gemini",
+        "llm",
+        "mcp",
+        "mcp-for-blender",
+        "mcp-server",
+        "model-context-protocol",
+        "ollama",
+        "opencode"
+      ],
+      "created_at": "2026-11-19T14:43:10Z",
+      "updated_at": "2026-11-23T09:38:06Z",
+      "pushed_at": "2026-11-22T13:29:36Z",
+      "ai_summary": {
+        "summary": "一个使用Unknown开发的开源项目：AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.，已获得2,760个star。",
+        "highlights": [
+          "2,760 stars",
+          "Unknown"
+        ],
+        "tech_summary": "Unknown",
+        "use_case": "开发工具",
+        "source": "fallback"
+      },
+      "images": {
+        "total_count": 1,
+        "image_list": [
+          {
+            "filename": "1_studio.png",
+            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/blender-ai-mcp-addon/1_studio.png",
+            "size": 136874,
+            "content_type": "image/png",
+            "downloaded_at": "2026-11-23T10:35:14.597Z",
+            "original_url": "docs/images/studio.png",
+            "absolute_url": "https://raw.githubusercontent.com/bookwjitchieni1986/blender-ai-mcp-addon/main/docs/images/studio.png"
+          }
+        ],
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/blender-ai-mcp-addon",
+        "representative_image": {
+          "filename": "1_studio.png",
+          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/blender-ai-mcp-addon/1_studio.png",
+          "size": 136874,
+          "content_type": "image/png",
+          "downloaded_at": "2026-11-23T10:35:14.597Z",
+          "original_url": "docs/images/studio.png",
+          "absolute_url": "https://raw.githubusercontent.com/bookwjitchieni1986/blender-ai-mcp-addon/main/docs/images/studio.png"
+        }
+      },
+      "activity_score": 81,
+      "popularity_score": 66,
+      "freshness_score": 100,
+      "overall_score": 77,
+      "trend": {
+        "status": "new",
+        "star_change": 0,
+        "rank_change": 0,
+        "is_new": true
+      }
+    },
+    {
+      "rank": 3,
+      "name": "xbox-emulator",
+      "full_name": "omonkeyz/xbox-emulator",
+      "owner": "omonkeyz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/246595960?v=4",
+      "stars": 1457,
+      "forks": 89,
+      "issues": 69,
+      "watchers": 1457,
+      "description": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
+      "homepage": null,
+      "clone_url": "https://github.com/omonkeyz/xbox-emulator.git",
+      "ssh_url": "git@github.com:omonkeyz/xbox-emulator.git",
+      "html_url": "https://github.com/omonkeyz/xbox-emulator",
+      "language": "Rust",
+      "primary_language": "Rust",
+      "languages": {
+        "Rust": 16702671,
+        "Python": 233054,
+        "PowerShell": 167468,
+        "C++": 14841,
+        "C": 14838,
+        "Shell": 6710,
+        "Perl": 893,
+        "HLSL": 653
+      },
+      "tech_stack": [
+        "Rust",
+        "Python",
+        "PowerShell",
+        "C++",
+        "C",
+        "Shell",
+        "Perl",
+        "HLSL"
+      ],
+      "topics": [],
+      "created_at": "2026-11-21T08:08:39Z",
+      "updated_at": "2026-11-23T10:34:31Z",
+      "pushed_at": "2026-11-23T10:13:15Z",
+      "ai_summary": {
+        "summary": "一个使用Rust开发的开源项目：Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)，已获得1,457个star。",
+        "highlights": [
+          "1,457 stars",
+          "Rust"
+        ],
+        "tech_summary": "Rust",
+        "use_case": "开发工具",
+        "source": "fallback"
+      },
+      "images": {
+        "total_count": 1,
+        "image_list": [
+          {
+            "filename": "1_badge-imports.svg",
+            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/xbox-emulator/1_badge-imports.svg",
+            "size": 397,
+            "content_type": "image/svg+xml",
+            "downloaded_at": "2026-11-23T10:35:17.818Z",
+            "original_url": "docs/img/badge-imports.svg",
+            "absolute_url": "https://raw.githubusercontent.com/omonkeyz/xbox-emulator/main/docs/img/badge-imports.svg"
+          }
+        ],
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/xbox-emulator",
+        "representative_image": {
+          "filename": "1_badge-imports.svg",
+          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/xbox-emulator/1_badge-imports.svg",
+          "size": 397,
+          "content_type": "image/svg+xml",
+          "downloaded_at": "2026-11-23T10:35:17.818Z",
+          "original_url": "docs/img/badge-imports.svg",
+          "absolute_url": "https://raw.githubusercontent.com/omonkeyz/xbox-emulator/main/docs/img/badge-imports.svg"
+        }
+      },
+      "activity_score": 82,
+      "popularity_score": 64,
+      "freshness_score": 100,
+      "overall_score": 77,
+      "trend": {
+        "status": "new",
+        "star_change": 0,
+        "rank_change": 0,
+        "is_new": true
+      }
+    },
+    {
+      "rank": 4,
+      "name": "Xbox2Windows",
+      "full_name": "R0Y00/Xbox2Windows",
+      "owner": "R0Y00",
+      "avatar_url": "https://avatars.githubusercontent.com/u/128987794?v=4",
+      "stars": 1382,
+      "forks": 136,
+      "issues": 72,
+      "watchers": 1382,
+      "description": "GTA VI static recompilation research for x64 Windows. Source-built EXEs run on Windows, and two translated pixel shaders match reference outputs on hardware and WARP. Full-game startup is unverified.",
+      "homepage": null,
+      "clone_url": "https://github.com/R0Y00/Xbox2Windows.git",
+      "ssh_url": "git@github.com:R0Y00/Xbox2Windows.git",
+      "html_url": "https://github.com/R0Y00/Xbox2Windows",
+      "language": "Python",
+      "primary_language": "Python",
+      "languages": {
+        "Python": 4543635,
+        "C++": 812051,
+        "Assembly": 535366,
+        "CMake": 222899,
+        "HLSL": 49881,
+        "C": 48727,
+        "PowerShell": 19309,
+        "Zig": 972
+      },
+      "tech_stack": [
+        "Python",
+        "C++",
+        "Assembly",
+        "CMake",
+        "HLSL",
+        "C",
+        "PowerShell",
+        "Zig"
+      ],
+      "topics": [
+        "d3d12",
+        "directx-raytracing",
+        "scarlett",
+        "static-recompilation",
+        "windows",
+        "xbox",
+        "xbox-series-x"
+      ],
+      "created_at": "2026-11-20T17:43:52Z",
+      "updated_at": "2026-11-23T10:34:32Z",
+      "pushed_at": "2026-11-23T10:29:28Z",
+      "ai_summary": {
+        "summary": "一个使用Python开发的开源项目：GTA VI static recompilation research for x64 Windows. Source-built EXEs run on Windows, and two translated pixel shaders match reference outputs on hardware and WARP. Full-game startup is unverified.，已获得1,382个star。",
+        "highlights": [
+          "1,382 stars",
+          "Python"
+        ],
+        "tech_summary": "Python",
+        "use_case": "开发工具",
+        "source": "fallback"
+      },
+      "images": {
+        "total_count": 1,
+        "image_list": [
+          {
+            "filename": "1_dashboard.svg",
+            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/xbox2windows/1_dashboard.svg",
+            "size": 222111,
+            "content_type": "image/svg+xml",
+            "downloaded_at": "2026-11-23T10:35:18.889Z",
+            "original_url": "https://raw.githubusercontent.com/R0Y00/Xbox2Windows/refs/heads/coverage-dashboard/dashboard.svg",
+            "absolute_url": "https://raw.githubusercontent.com/R0Y00/Xbox2Windows/refs/heads/coverage-dashboard/dashboard.svg"
+          }
+        ],
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/xbox2windows",
+        "representative_image": {
+          "filename": "1_dashboard.svg",
+          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/xbox2windows/1_dashboard.svg",
+          "size": 222111,
+          "content_type": "image/svg+xml",
+          "downloaded_at": "2026-11-23T10:35:18.889Z",
+          "original_url": "https://raw.githubusercontent.com/R0Y00/Xbox2Windows/refs/heads/coverage-dashboard/dashboard.svg",
+          "absolute_url": "https://raw.githubusercontent.com/R0Y00/Xbox2Windows/refs/heads/coverage-dashboard/dashboard.svg"
+        }
+      },
+      "activity_score": 83,
+      "popularity_score": 65,
+      "freshness_score": 100,
+      "overall_score": 77,
+      "trend": {
+        "status": "new",
+        "star_change": 0,
+        "rank_change": 0,
+        "is_new": true
+      }
+    },
+    {
+      "rank": 5,
+      "name": "WinRust",
+      "full_name": "Lemxy/WinRust",
+      "owner": "Lemxy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/183076981?v=4",
+      "stars": 1307,
+      "forks": 74,
+      "issues": 52,
+      "watchers": 1307,
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "homepage": "",
+      "clone_url": "https://github.com/Lemxy/WinRust.git",
+      "ssh_url": "git@github.com:Lemxy/WinRust.git",
+      "html_url": "https://github.com/Lemxy/WinRust",
+      "language": "Rust",
+      "primary_language": "Rust",
+      "languages": {
+        "Rust": 2174739,
+        "JavaScript": 86839,
+        "PowerShell": 16260,
+        "Python": 6429
+      },
+      "tech_stack": [
+        "Rust",
+        "JavaScript",
+        "PowerShell",
+        "Python"
+      ],
+      "topics": [],
+      "created_at": "2026-11-17T14:27:06Z",
+      "updated_at": "2026-11-23T10:15:23Z",
+      "pushed_at": "2026-11-22T21:12:31Z",
+      "ai_summary": {
+        "summary": "一个使用Rust开发的开源项目：Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.，已获得1,307个star。",
+        "highlights": [
+          "1,307 stars",
+          "Rust"
+        ],
+        "tech_summary": "Rust",
+        "use_case": "开发工具",
+        "source": "fallback"
+      },
+      "images": {
+        "total_count": 1,
+        "image_list": [
+          {
+            "filename": "1_taskbar.webp",
+            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/winrust/1_taskbar.webp",
+            "size": 100696,
+            "content_type": "image/webp",
+            "downloaded_at": "2026-11-23T10:35:19.956Z",
+            "original_url": "docs/screenshots/taskbar.webp",
+            "absolute_url": "https://raw.githubusercontent.com/Lemxy/WinRust/main/docs/screenshots/taskbar.webp"
+          }
+        ],
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/winrust",
+        "representative_image": {
+          "filename": "1_taskbar.webp",
+          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/winrust/1_taskbar.webp",
+          "size": 100696,
+          "content_type": "image/webp",
+          "downloaded_at": "2026-11-23T10:35:19.956Z",
+          "original_url": "docs/screenshots/taskbar.webp",
+          "absolute_url": "https://raw.githubusercontent.com/Lemxy/WinRust/main/docs/screenshots/taskbar.webp"
+        }
+      },
+      "activity_score": 81,
+      "popularity_score": 63,
+      "freshness_score": 100,
+      "overall_score": 76,
+      "trend": {
+        "status": "new",
+        "star_change": 0,
+        "rank_change": 0,
+        "is_new": true
+      }
+    },
+    {
+      "rank": 6,
+      "name": "riemann-hypothesis",
+      "full_name": "leanprover-community/riemann-hypothesis",
+      "owner": "leanprover-community",
+      "avatar_url": "https://avatars.githubusercontent.com/u/41703605?v=4",
+      "stars": 717,
+      "forks": 192,
+      "issues": 211,
+      "watchers": 717,
+      "description": "Independent Comparator setup for the Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20)",
+      "homepage": "",
+      "clone_url": "https://github.com/leanprover-community/riemann-hypothesis.git",
+      "ssh_url": "git@github.com:leanprover-community/riemann-hypothesis.git",
+      "html_url": "https://github.com/leanprover-community/riemann-hypothesis",
+      "language": "Lean",
+      "primary_language": "Lean",
+      "languages": {
+        "Lean": 1123589556,
+        "Python": 657279,
+        "Shell": 2562
+      },
+      "tech_stack": [
+        "Lean",
+        "Python",
+        "Shell"
+      ],
+      "topics": [],
+      "created_at": "2026-11-20T14:47:49Z",
+      "updated_at": "2026-11-23T10:28:16Z",
+      "pushed_at": "2026-11-23T09:51:21Z",
+      "ai_summary": {
+        "summary": "一个使用Lean开发的开源项目：Independent Comparator setup for the Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20)，已获得717个star。",
+        "highlights": [
+          "717 stars",
+          "Lean"
+        ],
+        "tech_summary": "Lean",
+        "use_case": "开发工具",
+        "source": "fallback"
+      },
+      "images": {
+        "total_count": 1,
+        "image_list": [
+          {
+            "filename": "1_badge.svg",
+            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/riemann-hypothesis/1_badge.svg",
+            "size": 2275,
+            "content_type": "image/svg+xml; charset=utf-8",
+            "downloaded_at": "2026-11-23T10:35:22.213Z",
+            "original_url": "https://github.com/leanprover-community/riemann-hypothesis/actions/workflows/checks.yml/badge.svg",
+            "absolute_url": "https://github.com/leanprover-community/riemann-hypothesis/actions/workflows/checks.yml/badge.svg"
+          }
+        ],
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/riemann-hypothesis",
+        "representative_image": {
+          "filename": "1_badge.svg",
+          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/riemann-hypothesis/1_badge.svg",
+          "size": 2275,
+          "content_type": "image/svg+xml; charset=utf-8",
+          "downloaded_at": "2026-11-23T10:35:22.213Z",
+          "original_url": "https://github.com/leanprover-community/riemann-hypothesis/actions/workflows/checks.yml/badge.svg",
+          "absolute_url": "https://github.com/leanprover-community/riemann-hypothesis/actions/workflows/checks.yml/badge.svg"
+        }
+      },
+      "activity_score": 84,
+      "popularity_score": 61,
+      "freshness_score": 100,
+      "overall_score": 76,
+      "trend": {
+        "status": "new",
+        "star_change": 0,
+        "rank_change": 0,
+        "is_new": true
+      }
+    },
+    {
+      "rank": 7,
+      "name": "neonclipping",
+      "full_name": "iamajmeena/neonclipping",
+      "owner": "iamajmeena",
+      "avatar_url": "https://avatars.githubusercontent.com/u/265551449?v=4",
+      "stars": 2212,
+      "forks": 133,
+      "issues": 30,
+      "watchers": 2212,
+      "description": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
+      "homepage": null,
+      "clone_url": "https://github.com/iamajmeena/neonclipping.git",
+      "ssh_url": "git@github.com:iamajmeena/neonclipping.git",
+      "html_url": "https://github.com/iamajmeena/neonclipping",
+      "language": "Python",
+      "primary_language": "Python",
+      "languages": {
+        "Python": 490892,
+        "JavaScript": 39912,
+        "HTML": 39306,
+        "PowerShell": 16836,
+        "Shell": 3873,
+        "Batchfile": 870
+      },
+      "tech_stack": [
+        "Python",
+        "JavaScript",
+        "HTML",
+        "PowerShell",
+        "Shell",
+        "Batchfile",
+        "ai-video-clipper",
+        "clipping"
+      ],
+      "topics": [
+        "ai-video-clipper",
+        "clipping",
+        "faster-whisper",
+        "ffmpeg",
+        "gameplay-clipper",
+        "local-llm",
+        "ollama",
+        "open-source-video-editor",
+        "opusclip-alternative",
+        "shorts",
+        "twitch-clips",
+        "vertical-video",
+        "video",
+        "whisper",
+        "youtube-shorts-generator",
+        "yt-dlp"
+      ],
+      "created_at": "2026-11-19T10:00:43Z",
+      "updated_at": "2026-11-23T10:34:16Z",
+      "pushed_at": "2026-11-21T22:46:46Z",
+      "ai_summary": {
+        "summary": "一个使用Python开发的开源项目：Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).，已获得2,212个star。",
+        "highlights": [
+          "2,212 stars",
+          "Python"
+        ],
+        "tech_summary": "Python",
+        "use_case": "开发工具",
+        "source": "fallback"
+      },
+      "images": {
+        "total_count": 1,
+        "image_list": [
+          {
+            "filename": "1_demo.gif",
+            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/neonclipping/1_demo.gif",
+            "size": 1710435,
+            "content_type": "image/gif",
+            "downloaded_at": "2026-11-23T10:35:16.752Z",
+            "original_url": "docs/demo.gif",
+            "absolute_url": "https://raw.githubusercontent.com/iamajmeena/neonclipping/main/docs/demo.gif"
+          }
+        ],
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/neonclipping",
+        "representative_image": {
+          "filename": "1_demo.gif",
+          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/neonclipping/1_demo.gif",
+          "size": 1710435,
+          "content_type": "image/gif",
+          "downloaded_at": "2026-11-23T10:35:16.752Z",
+          "original_url": "docs/demo.gif",
+          "absolute_url": "https://raw.githubusercontent.com/iamajmeena/neonclipping/main/docs/demo.gif"
+        }
+      },
+      "activity_score": 70,
+      "popularity_score": 68,
+      "freshness_score": 100,
+      "overall_score": 75,
+      "trend": {
+        "status": "new",
+        "star_change": 0,
+        "rank_change": 0,
+        "is_new": true
+      }
+    },
+    {
+      "rank": 8,
+      "name": "fast-anything",
+      "full_name": "EL4CTEO/fast-anything",
+      "owner": "EL4CTEO",
+      "avatar_url": "https://avatars.githubusercontent.com/u/215285446?v=4",
+      "stars": 2541,
+      "forks": 158,
+      "issues": 12,
+      "watchers": 2541,
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
+      "homepage": "https://www.npmjs.com/package/@el4cteo/fast-anything",
+      "clone_url": "https://github.com/EL4CTEO/fast-anything.git",
+      "ssh_url": "git@github.com:EL4CTEO/fast-anything.git",
+      "html_url": "https://github.com/EL4CTEO/fast-anything",
+      "language": "Rust",
+      "primary_language": "Rust",
+      "languages": {
+        "Rust": 452134,
+        "Python": 59758,
+        "JavaScript": 34338,
+        "C#": 31522,
+        "Java": 30863,
+        "R": 21369,
+        "Ruby": 20468,
+        "C++": 20194,
+        "PHP": 19766,
+        "C": 12697,
+        "Go": 8454
+      },
+      "tech_stack": [
+        "Rust",
+        "Python",
+        "JavaScript",
+        "C#",
+        "Java",
+        "R",
+        "Ruby",
+        "C++"
+      ],
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "developer-tools",
+        "ffi",
+        "mcp",
+        "mcp-server",
+        "napi-rs",
+        "nodejs",
+        "optimization",
+        "performance",
+        "profiler",
+        "pyo3",
+        "python",
+        "rewrite-it-in-rust",
+        "ruby",
+        "rust",
+        "typescript"
+      ],
+      "created_at": "2026-11-21T14:40:27Z",
+      "updated_at": "2026-11-23T10:33:56Z",
+      "pushed_at": "2026-11-23T01:28:18Z",
+      "ai_summary": {
+        "summary": "一个使用Rust开发的开源项目：Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.，已获得2,541个star。",
+        "highlights": [
+          "2,541 stars",
+          "Rust"
+        ],
+        "tech_summary": "Rust",
+        "use_case": "开发工具",
+        "source": "fallback"
+      },
+      "images": {
+        "total_count": 1,
+        "image_list": [
+          {
+            "filename": "1_wordmark.png",
+            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/fast-anything/1_wordmark.png",
+            "size": 46092,
+            "content_type": "image/png",
+            "downloaded_at": "2026-11-23T10:35:15.612Z",
+            "original_url": "https://raw.githubusercontent.com/EL4CTEO/fast-anything/main/docs/assets/wordmark.png",
+            "absolute_url": "https://raw.githubusercontent.com/EL4CTEO/fast-anything/main/docs/assets/wordmark.png"
+          }
+        ],
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/fast-anything",
+        "representative_image": {
+          "filename": "1_wordmark.png",
+          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/fast-anything/1_wordmark.png",
+          "size": 46092,
+          "content_type": "image/png",
+          "downloaded_at": "2026-11-23T10:35:15.612Z",
+          "original_url": "https://raw.githubusercontent.com/EL4CTEO/fast-anything/main/docs/assets/wordmark.png",
+          "absolute_url": "https://raw.githubusercontent.com/EL4CTEO/fast-anything/main/docs/assets/wordmark.png"
+        }
+      },
+      "activity_score": 60,
+      "popularity_score": 70,
+      "freshness_score": 100,
+      "overall_score": 73,
+      "trend": {
+        "status": "new",
+        "star_change": 0,
+        "rank_change": 0,
+        "is_new": true
+      }
+    },
+    {
+      "rank": 9,
+      "name": "nospeaker",
+      "full_name": "os6/nospeaker",
+      "owner": "os6",
+      "avatar_url": "https://avatars.githubusercontent.com/u/239950?v=4",
+      "stars": 806,
+      "forks": 45,
+      "issues": 6,
+      "watchers": 806,
+      "description": "make your macbook's trackpad talk using its haptic motor",
+      "homepage": "https://x.com/codycollier",
+      "clone_url": "https://github.com/os6/nospeaker.git",
+      "ssh_url": "git@github.com:os6/nospeaker.git",
+      "html_url": "https://github.com/os6/nospeaker",
+      "language": "Swift",
+      "primary_language": "Swift",
+      "languages": {
+        "Swift": 74443,
+        "Shell": 4737
+      },
+      "tech_stack": [
+        "Swift",
+        "Shell",
+        "haptics",
+        "macos",
+        "swift",
+        "trackpad"
+      ],
+      "topics": [
+        "haptics",
+        "macos",
+        "swift",
+        "trackpad"
+      ],
+      "created_at": "2026-11-22T12:05:54Z",
+      "updated_at": "2026-11-23T10:32:33Z",
+      "pushed_at": "2026-11-22T13:14:23Z",
+      "ai_summary": {
+        "summary": "一个使用Swift开发的开源项目：make your macbook's trackpad talk using its haptic motor，已获得806个star。",
+        "highlights": [
+          "806 stars",
+          "Swift"
+        ],
+        "tech_summary": "Swift",
+        "use_case": "开发工具",
+        "source": "fallback"
+      },
+      "images": {
+        "total_count": 0,
+        "image_list": [],
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/nospeaker",
+        "representative_image": null
+      },
+      "activity_score": 55,
+      "popularity_score": 58,
+      "freshness_score": 100,
+      "overall_score": 66,
+      "trend": {
+        "status": "new",
+        "star_change": 0,
+        "rank_change": 0,
+        "is_new": true
+      }
+    },
+    {
+      "rank": 10,
+      "name": "xnulinux",
+      "full_name": "AFK-surf/xnulinux",
+      "owner": "AFK-surf",
+      "avatar_url": "https://avatars.githubusercontent.com/u/221804798?v=4",
+      "stars": 704,
+      "forks": 24,
+      "issues": 1,
+      "watchers": 704,
+      "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+      "homepage": "",
+      "clone_url": "https://github.com/AFK-surf/xnulinux.git",
+      "ssh_url": "git@github.com:AFK-surf/xnulinux.git",
+      "html_url": "https://github.com/AFK-surf/xnulinux",
+      "language": "Objective-C++",
+      "primary_language": "Objective-C++",
+      "languages": {
+        "Objective-C++": 312507,
+        "C": 207985,
+        "C++": 182864,
+        "Rust": 78682,
+        "Shell": 75177,
+        "Python": 31698,
+        "Objective-C": 14909,
+        "Assembly": 11064,
+        "Metal": 856,
+        "Makefile": 650
+      },
+      "tech_stack": [
+        "Objective-C++",
+        "C",
+        "C++",
+        "Rust",
+        "Shell",
+        "Python",
+        "Objective-C",
+        "Assembly"
+      ],
+      "topics": [],
+      "created_at": "2026-11-20T10:18:31Z",
+      "updated_at": "2026-11-23T10:33:55Z",
+      "pushed_at": "2026-11-23T09:58:17Z",
+      "ai_summary": {
+        "summary": "一个使用Objective-C++开发的开源项目：XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)，已获得704个star。",
+        "highlights": [
+          "704 stars",
+          "Objective-C++"
+        ],
+        "tech_summary": "Objective-C++",
+        "use_case": "开发工具",
+        "source": "fallback"
+      },
+      "images": {
+        "total_count": 1,
+        "image_list": [
+          {
+            "filename": "1_macos-and-linux.jpg",
+            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/xnulinux/1_macos-and-linux.jpg",
+            "size": 292456,
+            "content_type": "image/jpeg",
+            "downloaded_at": "2026-11-23T10:35:23.227Z",
+            "original_url": "docs/images/macos-and-linux.jpg",
+            "absolute_url": "https://raw.githubusercontent.com/AFK-surf/xnulinux/main/docs/images/macos-and-linux.jpg"
+          }
+        ],
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/xnulinux",
+        "representative_image": {
+          "filename": "1_macos-and-linux.jpg",
+          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-48/xnulinux/1_macos-and-linux.jpg",
+          "size": 292456,
+          "content_type": "image/jpeg",
+          "downloaded_at": "2026-11-23T10:35:23.227Z",
+          "original_url": "docs/images/macos-and-linux.jpg",
+          "absolute_url": "https://raw.githubusercontent.com/AFK-surf/xnulinux/main/docs/images/macos-and-linux.jpg"
+        }
+      },
+      "activity_score": 51,
+      "popularity_score": 56,
+      "freshness_score": 100,
+      "overall_score": 63,
+      "trend": {
+        "status": "new",
+        "star_change": 0,
+        "rank_change": 0,
+        "is_new": true
+      }
+    }
+  ],
+  "statistics": {
+    "total_stars": 32278,
+    "total_forks": 2449,
+    "average_stars": 3228,
+    "average_forks": 245,
+    "top_languages": [
+      {
+        "name": "Python",
+        "count": 3
+      },
+      {
+        "name": "Rust",
+        "count": 3
+      },
+      {
+        "name": "Unknown",
+        "count": 1
+      },
+      {
+        "name": "Lean",
+        "count": 1
+      },
+      {
+        "name": "Swift",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "name": "ai-agents",
+        "count": 2
+      },
+      {
+        "name": "mcp",
+        "count": 2
+      },
+      {
+        "name": "mcp-server",
+        "count": 2
+      },
+      {
+        "name": "ollama",
+        "count": 2
+      },
+      {
+        "name": "ai-assistant",
+        "count": 1
+      },
+      {
+        "name": "blender",
+        "count": 1
+      },
+      {
+        "name": "blender-addon",
+        "count": 1
+      },
+      {
+        "name": "blender-ai",
+        "count": 1
+      },
+      {
+        "name": "blender-automation",
+        "count": 1
+      },
+      {
+        "name": "blender-mcp",
+        "count": 1
+      }
+    ],
+    "score_distribution": {
+      "min": 63,
+      "max": 93,
+      "average": 75,
+      "median": 76
+    }
+  },
+  "generated_at": "2026-11-23T10:35:23.232Z"
+}

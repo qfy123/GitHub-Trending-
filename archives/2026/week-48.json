@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "report_title": "GitHub趋势排行榜 - 2026年第48周",
+    "year": 2026,
+    "week": 48,
+    "week_range": {
+      "start": "2026-11-22",
+      "end": "2026-11-28"
+    },
+    "total_repositories": 10,
+    "generation_date": "2026-11-28 23:59:59",
+    "next_update": "2026-12-05"
+  },
+  "repositories": [
+    {
+      "full_name": "ItsNotRexed/Leonida",
+      "rank": 1,
+      "stars": 18392,
+      "forks": 1559,
+      "overall_score": 93
+    },
+    {
+      "full_name": "bookwjitchieni1986/blender-ai-mcp-addon",
+      "rank": 2,
+      "stars": 2760,
+      "forks": 39,
+      "overall_score": 77
+    },
+    {
+      "full_name": "omonkeyz/xbox-emulator",
+      "rank": 3,
+      "stars": 1457,
+      "forks": 89,
+      "overall_score": 77
+    },
+    {
+      "full_name": "R0Y00/Xbox2Windows",
+      "rank": 4,
+      "stars": 1382,
+      "forks": 136,
+      "overall_score": 77
+    },
+    {
+      "full_name": "Lemxy/WinRust",
+      "rank": 5,
+      "stars": 1307,
+      "forks": 74,
+      "overall_score": 76
+    },
+    {
+      "full_name": "leanprover-community/riemann-hypothesis",
+      "rank": 6,
+      "stars": 717,
+      "forks": 192,
+      "overall_score": 76
+    },
+    {
+      "full_name": "iamajmeena/neonclipping",
+      "rank": 7,
+      "stars": 2212,
+      "forks": 133,
+      "overall_score": 75
+    },
+    {
+      "full_name": "EL4CTEO/fast-anything",
+      "rank": 8,
+      "stars": 2541,
+      "forks": 158,
+      "overall_score": 73
+    },
+    {
+      "full_name": "os6/nospeaker",
+      "rank": 9,
+      "stars": 806,
+      "forks": 45,
+      "overall_score": 66
+    },
+    {
+      "full_name": "AFK-surf/xnulinux",
+      "rank": 10,
+      "stars": 704,
+      "forks": 24,
+      "overall_score": 63
+    }
+  ],
+  "generated_at": "2026-11-23T10:35:23.232Z"
+}
