@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "report_title": "GitHub趋势排行榜 - 2026年第49周",
+    "year": 2026,
+    "week": 49,
+    "week_range": {
+      "start": "2026-11-29",
+      "end": "2026-12-05"
+    },
+    "total_repositories": 10,
+    "generation_date": "2026-12-05 23:59:59",
+    "next_update": "2026-12-12"
+  },
+  "repositories": [
+    {
+      "full_name": "trustno1-coder/VIctory-NVIDIA",
+      "rank": 1,
+      "stars": 10124,
+      "forks": 3068,
+      "overall_score": 93
+    },
+    {
+      "full_name": "fxceless/victory-fork",
+      "rank": 2,
+      "stars": 3397,
+      "forks": 1014,
+      "overall_score": 88
+    },
+    {
+      "full_name": "nexu-io/opengame",
+      "rank": 3,
+      "stars": 3943,
+      "forks": 597,
+      "overall_score": 86
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "rank": 4,
+      "stars": 3927,
+      "forks": 611,
+      "overall_score": 83
+    },
+    {
+      "full_name": "ZigZagBoi1/ScarlettPort",
+      "rank": 5,
+      "stars": 1778,
+      "forks": 245,
+      "overall_score": 80
+    },
+    {
+      "full_name": "Reukix/Reloc",
+      "rank": 6,
+      "stars": 3801,
+      "forks": 894,
+      "overall_score": 78
+    },
+    {
+      "full_name": "gary23w/f-ck_data_brokers",
+      "rank": 7,
+      "stars": 2790,
+      "forks": 291,
+      "overall_score": 76
+    },
+    {
+      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
+      "rank": 8,
+      "stars": 1908,
+      "forks": 1,
+      "overall_score": 62
+    },
+    {
+      "full_name": "quartzdev666/windows-pdf-editor",
+      "rank": 9,
+      "stars": 1869,
+      "forks": 0,
+      "overall_score": 61
+    },
+    {
+      "full_name": "hollow-445/windows-keyboard-manager",
+      "rank": 10,
+      "stars": 1762,
+      "forks": 0,
+      "overall_score": 61
+    }
+  ],
+  "generated_at": "2026-11-30T11:24:14.788Z"
+}
