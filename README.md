@@ -18,221 +18,219 @@
 ## 📈 本周排行榜
 
 <!-- TRENDING-START -->
-### GitHub趋势排行榜 - 2026年第49周
+### GitHub趋势排行榜 - 2026年第50周
 
-**📅 统计周期**: 2026-11-29 ~ 2026-12-05  
+**📅 统计周期**: 2026-12-06 ~ 2026-12-12  
 **📊 项目总数**: 10 个  
-**⭐ 总Star数**: 35,299  
-**🔄 更新时间**: 2026-12-05 23:59:59  
+**⭐ 总Star数**: 35,734  
+**🔄 更新时间**: 2026-12-12 23:59:59  
 
 | 排名 | 项目 | 描述 | Star | Fork | 语言 | 趋势 |
 |------|------|------|------|------|------|------|
-| 1 | [VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | 一个使用Rust开发的开源项目：VIctory (Xbox Series compatibility layer)... | 10,124 | 3,068 | Rust | 🆕 |
-| 2 | [victory-fork](https://github.com/fxceless/victory-fork) | 一个使用Rust开发的开源项目：Work-in-progress fork of VIctory: getting... | 3,397 | 1,014 | Rust | 🆕 |
-| 3 | [opengame](https://github.com/nexu-io/opengame) | 一个使用TypeScript开发的开源项目：The Super Game Agent — ship your fi... | 3,943 | 597 | TypeScript | 🆕 |
-| 4 | [llm.asm](https://github.com/alesha-pro/llm.asm) | 一个使用Python开发的开源项目：Qwen3-0.6B inference (12 KB), bare-meta... | 3,927 | 611 | Python | 🆕 |
-| 5 | [ScarlettPort](https://github.com/ZigZagBoi1/ScarlettPort) | 一个使用Rust开发的开源项目：Native PC port layer for an Xbox Series X... | 1,778 | 245 | Rust | 🆕 |
-| 6 | [Reloc](https://github.com/Reukix/Reloc) | 一个使用Swift开发的开源项目：iOS accessory-level location simulator(i... | 3,801 | 894 | Swift | 🆕 |
-| 7 | [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 一个使用Python开发的开源项目：f*ck_data_brokers.py is a free, open-so... | 2,790 | 291 | Python | 🆕 |
-| 8 | [windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | 一个使用C#开发的开源项目：Free Windows 11 desktop app to customize Mi... | 1,908 | 1 | C# | 🆕 |
-| 9 | [windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) | 一个使用Python开发的开源项目：Free open-source Windows PDF editor to ... | 1,869 | 0 | Python | 🆕 |
-| 10 | [windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | 一个使用Haskell开发的开源项目：Free open-source keyboard remapping so... | 1,762 | 0 | Haskell | 🆕 |
+| 1 | [forma](https://github.com/wrong-nebula/forma) | 一个使用Rust开发的开源项目：A 1.2 MB pure-Rust rewrite of headless Bl... | 12,030 | 976 | Rust | 🆕 |
+| 2 | [larp](https://github.com/larpcity/larp) | 一个使用HLSL开发的开源项目：larp (CNF Build) - GPL-3.0-or-later Xbox ... | 7,455 | 1,340 | HLSL | 🆕 |
+| 3 | [WSM](https://github.com/mxhm11cr/WSM) | 一个使用C++开发的开源项目：Run macOS applications on your Windows des... | 4,752 | 302 | C++ | 🆕 |
+| 4 | [mcpfs](https://github.com/openai/mcpfs) | 一个使用Rust开发的开源项目：MCP Filesystem Tools，已获得2,784个star。 | 2,784 | 153 | Rust | 🆕 |
+| 5 | [keystone](https://github.com/seeARMS/keystone) | 一个使用Python开发的开源项目：A free, open-source virtual AI Key and ... | 1,240 | 137 | Python | 🆕 |
+| 6 | [Lyra](https://github.com/luka0x12/Lyra) | 一个使用Python开发的开源项目：A 326M-parameter decoder-only Transform... | 1,766 | 204 | Python | 🆕 |
+| 7 | [blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | 一个使用Unknown开发的开源项目：AI assistant and MCP server for Blende... | 1,581 | 5 | Unknown | 🆕 |
+| 8 | [uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | 一个使用HTML开发的开源项目：无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8... | 1,334 | 272 | HTML | 🆕 |
+| 9 | [Game-Anything](https://github.com/HKUDS/Game-Anything) | 一个使用JavaScript开发的开源项目：Game-Anything: Play Games. Learn An... | 1,566 | 157 | JavaScript | 🆕 |
+| 10 | [pixelcore](https://github.com/xikhar/pixelcore) | 一个使用JavaScript开发的开源项目：An Agent Skill for making pixel art... | 1,226 | 114 | JavaScript | 🆕 |
 
 ### 🔥 详细介绍
 
-#### 1. [VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) ![Star](https://img.shields.io/github/stars/trustno1-coder/VIctory-NVIDIA?style=social)
+#### 1. [forma](https://github.com/wrong-nebula/forma) ![Star](https://img.shields.io/github/stars/wrong-nebula/forma?style=social)
 
-**📝 项目简介**: 一个使用Rust开发的开源项目：VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.，已获得10,124个star。
+<img src="./images/2026/week-50/forma/1_readme_hero.png" alt="forma" width="500"/>
+
+**📝 项目简介**: 一个使用Rust开发的开源项目：A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server，已获得12,030个star。
 
 **✨ 核心特性**:
-- 10,124 stars
+- 12,030 stars
 - Rust
 
 **📊 项目统计**:
-- **⭐ Star数**: 10,124
-- **🔀 Fork数**: 3,068
-- **👀 Watch数**: 10,124
+- **⭐ Star数**: 12,030
+- **🔀 Fork数**: 976
+- **👀 Watch数**: 12,030
 - **📝 语言**: Rust
-- **💻 技术栈**: Rust, PowerShell, Python, Batchfile, Shell, compatibility-layer
+- **💻 技术栈**: Rust, Python, JavaScript, Jupyter Notebook, Dockerfile, 3d
 - **📈 趋势**: 🆕 新上榜项目
 
 ---
 
-#### 2. [victory-fork](https://github.com/fxceless/victory-fork) ![Star](https://img.shields.io/github/stars/fxceless/victory-fork?style=social)
+#### 2. [larp](https://github.com/larpcity/larp) ![Star](https://img.shields.io/github/stars/larpcity/larp?style=social)
 
-**📝 项目简介**: 一个使用Rust开发的开源项目：Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.，已获得3,397个star。
+<img src="./images/2026/week-50/larp/1_badge.svg" alt="larp" width="500"/>
+
+**📝 项目简介**: 一个使用HLSL开发的开源项目：larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.，已获得7,455个star。
 
 **✨ 核心特性**:
-- 3,397 stars
+- 7,455 stars
+- HLSL
+
+**📊 项目统计**:
+- **⭐ Star数**: 7,455
+- **🔀 Fork数**: 1,340
+- **👀 Watch数**: 7,455
+- **📝 语言**: HLSL
+- **💻 技术栈**: HLSL, Rust, C++, Python, C, AWS
+- **📈 趋势**: 🆕 新上榜项目
+
+---
+
+#### 3. [WSM](https://github.com/mxhm11cr/WSM) ![Star](https://img.shields.io/github/stars/mxhm11cr/WSM?style=social)
+
+<img src="./images/2026/week-50/wsm/1_logicpro.webp" alt="WSM" width="500"/>
+
+**📝 项目简介**: 一个使用C++开发的开源项目：Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.，已获得4,752个star。
+
+**✨ 核心特性**:
+- 4,752 stars
+- C++
+
+**📊 项目统计**:
+- **⭐ Star数**: 4,752
+- **🔀 Fork数**: 302
+- **👀 Watch数**: 4,752
+- **📝 语言**: C++
+- **💻 技术栈**: C++, Shell, JavaScript, CSS, PowerShell, HTML
+- **📈 趋势**: 🆕 新上榜项目
+
+---
+
+#### 4. [mcpfs](https://github.com/openai/mcpfs) ![Star](https://img.shields.io/github/stars/openai/mcpfs?style=social)
+
+**📝 项目简介**: 一个使用Rust开发的开源项目：MCP Filesystem Tools，已获得2,784个star。
+
+**✨ 核心特性**:
+- 2,784 stars
 - Rust
 
 **📊 项目统计**:
-- **⭐ Star数**: 3,397
-- **🔀 Fork数**: 1,014
-- **👀 Watch数**: 3,397
+- **⭐ Star数**: 2,784
+- **🔀 Fork数**: 153
+- **👀 Watch数**: 2,784
 - **📝 语言**: Rust
-- **💻 技术栈**: Rust, PowerShell, Python, Batchfile, Shell, AWS
+- **💻 技术栈**: Rust, Python, Shell
 - **📈 趋势**: 🆕 新上榜项目
 
 ---
 
-#### 3. [opengame](https://github.com/nexu-io/opengame) ![Star](https://img.shields.io/github/stars/nexu-io/opengame?style=social)
+#### 5. [keystone](https://github.com/seeARMS/keystone) ![Star](https://img.shields.io/github/stars/seeARMS/keystone?style=social)
 
-<img src="./images/2026/week-49/opengame/1_opengame-logo.svg" alt="opengame" width="500"/>
+<img src="./images/2026/week-50/keystone/1_badge.svg" alt="keystone" width="500"/>
 
-**📝 项目简介**: 一个使用TypeScript开发的开源项目：The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).，已获得3,943个star。
-
-**✨ 核心特性**:
-- 3,943 stars
-- TypeScript
-
-**📊 项目统计**:
-- **⭐ Star数**: 3,943
-- **🔀 Fork数**: 597
-- **👀 Watch数**: 3,943
-- **📝 语言**: TypeScript
-- **💻 技术栈**: TypeScript, HTML, CSS, JavaScript, Python, Shell
-- **📈 趋势**: 🆕 新上榜项目
-
----
-
-#### 4. [llm.asm](https://github.com/alesha-pro/llm.asm) ![Star](https://img.shields.io/github/stars/alesha-pro/llm.asm?style=social)
-
-<img src="./images/2026/week-49/llm.asm/1_baremetal-vga.png" alt="llm.asm" width="500"/>
-
-**📝 项目简介**: 一个使用Python开发的开源项目：Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.，已获得3,927个star。
+**📝 项目简介**: 一个使用Python开发的开源项目：A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.，已获得1,240个star。
 
 **✨ 核心特性**:
-- 3,927 stars
+- 1,240 stars
 - Python
 
 **📊 项目统计**:
-- **⭐ Star数**: 3,927
-- **🔀 Fork数**: 611
-- **👀 Watch数**: 3,927
+- **⭐ Star数**: 1,240
+- **🔀 Fork数**: 137
+- **👀 Watch数**: 1,240
 - **📝 语言**: Python
-- **💻 技术栈**: Python, Assembly, C, Shell, TypeScript, Makefile
+- **🌐 官网**: [https://keystone.armstr.ng](https://keystone.armstr.ng)
+- **💻 技术栈**: Python, TypeScript, Shell, CSS, PLpgSQL, Dockerfile
 - **📈 趋势**: 🆕 新上榜项目
 
 ---
 
-#### 5. [ScarlettPort](https://github.com/ZigZagBoi1/ScarlettPort) ![Star](https://img.shields.io/github/stars/ZigZagBoi1/ScarlettPort?style=social)
+#### 6. [Lyra](https://github.com/luka0x12/Lyra) ![Star](https://img.shields.io/github/stars/luka0x12/Lyra?style=social)
 
-<img src="./images/2026/week-49/scarlettport/1_cell-v050.png" alt="ScarlettPort" width="500"/>
-
-**📝 项目简介**: 一个使用Rust开发的开源项目：Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.，已获得1,778个star。
+**📝 项目简介**: 一个使用Python开发的开源项目：A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.，已获得1,766个star。
 
 **✨ 核心特性**:
-- 1,778 stars
-- Rust
-
-**📊 项目统计**:
-- **⭐ Star数**: 1,778
-- **🔀 Fork数**: 245
-- **👀 Watch数**: 1,778
-- **📝 语言**: Rust
-- **💻 技术栈**: Rust, PowerShell, Python, Shell, Batchfile, amd
-- **📈 趋势**: 🆕 新上榜项目
-
----
-
-#### 6. [Reloc](https://github.com/Reukix/Reloc) ![Star](https://img.shields.io/github/stars/Reukix/Reloc?style=social)
-
-<img src="./images/2026/week-49/reloc/1_icon.png" alt="Reloc" width="500"/>
-
-**📝 项目简介**: 一个使用Swift开发的开源项目：iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)，已获得3,801个star。
-
-**✨ 核心特性**:
-- 3,801 stars
-- Swift
-
-**📊 项目统计**:
-- **⭐ Star数**: 3,801
-- **🔀 Fork数**: 894
-- **👀 Watch数**: 3,801
-- **📝 语言**: Swift
-- **💻 技术栈**: Swift, Objective-C
-- **📈 趋势**: 🆕 新上榜项目
-
----
-
-#### 7. [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) ![Star](https://img.shields.io/github/stars/gary23w/f-ck_data_brokers?style=social)
-
-<img src="./images/2026/week-49/f-ck_data_brokers/1_badge.svg" alt="f-ck_data_brokers" width="500"/>
-
-**📝 项目简介**: 一个使用Python开发的开源项目：f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.，已获得2,790个star。
-
-**✨ 核心特性**:
-- 2,790 stars
+- 1,766 stars
 - Python
 
 **📊 项目统计**:
-- **⭐ Star数**: 2,790
-- **🔀 Fork数**: 291
-- **👀 Watch数**: 2,790
+- **⭐ Star数**: 1,766
+- **🔀 Fork数**: 204
+- **👀 Watch数**: 1,766
 - **📝 语言**: Python
-- **🌐 官网**: [https://agent.garrettstimpson.ca/remove](https://agent.garrettstimpson.ca/remove)
-- **💻 技术栈**: Python, ccpa, cli, data-brokers, data-deletion, gdpr
+- **💻 技术栈**: Python
 - **📈 趋势**: 🆕 新上榜项目
 
 ---
 
-#### 8. [windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) ![Star](https://img.shields.io/github/stars/Leaf82770/windows-mica-backdrop-customizer?style=social)
+#### 7. [blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) ![Star](https://img.shields.io/github/stars/okimesem1983/blender-ai-mcp-addon?style=social)
 
-<img src="./images/2026/week-49/windows-mica-backdrop-customizer/1_banner.png" alt="windows-mica-backdrop-customizer" width="500"/>
+<img src="./images/2026/week-50/blender-ai-mcp-addon/1_studio.png" alt="blender-ai-mcp-addon" width="500"/>
 
-**📝 项目简介**: 一个使用C#开发的开源项目：Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.，已获得1,908个star。
+**📝 项目简介**: 一个使用Unknown开发的开源项目：AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.，已获得1,581个star。
 
 **✨ 核心特性**:
-- 1,908 stars
-- C#
+- 1,581 stars
+- Unknown
 
 **📊 项目统计**:
-- **⭐ Star数**: 1,908
-- **🔀 Fork数**: 1
-- **👀 Watch数**: 1,908
-- **📝 语言**: C#
-- **💻 技术栈**: C#, acrylic, backdrop, customization, desktop, desktop-app
+- **⭐ Star数**: 1,581
+- **🔀 Fork数**: 5
+- **👀 Watch数**: 1,581
+- **📝 语言**: Unknown
+- **💻 技术栈**: ai-agents, ai-assistant, blender, blender-addon, blender-ai, blender-automation
 - **📈 趋势**: 🆕 新上榜项目
 
 ---
 
-#### 9. [windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) ![Star](https://img.shields.io/github/stars/quartzdev666/windows-pdf-editor?style=social)
+#### 8. [uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) ![Star](https://img.shields.io/github/stars/paipiange/uncensored-nsfw-ai-zh?style=social)
 
-<img src="./images/2026/week-49/windows-pdf-editor/1_banner.png" alt="windows-pdf-editor" width="500"/>
-
-**📝 项目简介**: 一个使用Python开发的开源项目：Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.，已获得1,869个star。
+**📝 项目简介**: 一个使用HTML开发的开源项目：无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+），已获得1,334个star。
 
 **✨ 核心特性**:
-- 1,869 stars
-- Python
+- 1,334 stars
+- HTML
 
 **📊 项目统计**:
-- **⭐ Star数**: 1,869
-- **🔀 Fork数**: 0
-- **👀 Watch数**: 1,869
-- **📝 语言**: Python
-- **💻 技术栈**: Python, Shell, desktop-application, document-editor, document-management, gtk
+- **⭐ Star数**: 1,334
+- **🔀 Fork数**: 272
+- **👀 Watch数**: 1,334
+- **📝 语言**: HTML
+- **🌐 官网**: [https://paipiange.github.io/uncensored-nsfw-ai-zh/](https://paipiange.github.io/uncensored-nsfw-ai-zh/)
+- **💻 技术栈**: HTML, JavaScript
 - **📈 趋势**: 🆕 新上榜项目
 
 ---
 
-#### 10. [windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) ![Star](https://img.shields.io/github/stars/hollow-445/windows-keyboard-manager?style=social)
+#### 9. [Game-Anything](https://github.com/HKUDS/Game-Anything) ![Star](https://img.shields.io/github/stars/HKUDS/Game-Anything?style=social)
 
-<img src="./images/2026/week-49/windows-keyboard-manager/1_banner.png" alt="windows-keyboard-manager" width="500"/>
-
-**📝 项目简介**: 一个使用Haskell开发的开源项目：Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.，已获得1,762个star。
+**📝 项目简介**: 一个使用JavaScript开发的开源项目：Game-Anything: Play Games. Learn Anything，已获得1,566个star。
 
 **✨ 核心特性**:
-- 1,762 stars
-- Haskell
+- 1,566 stars
+- JavaScript
 
 **📊 项目统计**:
-- **⭐ Star数**: 1,762
-- **🔀 Fork数**: 0
-- **👀 Watch数**: 1,762
-- **📝 语言**: Haskell
-- **💻 技术栈**: Haskell, Nix, C++, C, Shell, Makefile
+- **⭐ Star数**: 1,566
+- **🔀 Fork数**: 157
+- **👀 Watch数**: 1,566
+- **📝 语言**: JavaScript
+- **🌐 官网**: [https://agx.cool](https://agx.cool)
+- **💻 技术栈**: JavaScript, CSS, Python, HTML, C#, GDScript
+- **📈 趋势**: 🆕 新上榜项目
+
+---
+
+#### 10. [pixelcore](https://github.com/xikhar/pixelcore) ![Star](https://img.shields.io/github/stars/xikhar/pixelcore?style=social)
+
+<img src="./images/2026/week-50/pixelcore/1_daylight-fog-layers.png" alt="pixelcore" width="500"/>
+
+**📝 项目简介**: 一个使用JavaScript开发的开源项目：An Agent Skill for making pixel art games and animations，已获得1,226个star。
+
+**✨ 核心特性**:
+- 1,226 stars
+- JavaScript
+
+**📊 项目统计**:
+- **⭐ Star数**: 1,226
+- **🔀 Fork数**: 114
+- **👀 Watch数**: 1,226
+- **📝 语言**: JavaScript
+- **💻 技术栈**: JavaScript, HTML, Node.js, AWS
 - **📈 趋势**: 🆕 新上榜项目
 
 ---
@@ -240,21 +238,21 @@
 ### 📈 本周统计
 
 **🔥 热门语言**:
-1. **Rust** (3 个项目)
-2. **Python** (3 个项目)
-3. **TypeScript** (1 个项目)
-4. **Swift** (1 个项目)
-5. **C#** (1 个项目)
+1. **Rust** (2 个项目)
+2. **Python** (2 个项目)
+3. **JavaScript** (2 个项目)
+4. **HLSL** (1 个项目)
+5. **C++** (1 个项目)
 
 **🏷️ 热门话题**:
-1. windows (4)
-2. compatibility-layer (2)
-3. nvidia (2)
-4. rust (2)
-5. mcp (2)
-6. customization (2)
-7. desktop (2)
-8. linux (2)
+1. ai-agents (3)
+2. mcp (2)
+3. ollama (2)
+4. llm (2)
+5. 3d (1)
+6. 3mf (1)
+7. cad (1)
+8. gltf (1)
 
 
 <!-- TRENDING-END -->
@@ -264,6 +262,7 @@
 <!-- HISTORY-START -->
 | 时间 | 周期 | 项目数 | 链接 |
 |------|------|--------|------|
+| 12-12 | 2026年第50周 | 10 个 | [查看详情](./archives/2026/week-50/report.md) |
 | 12-05 | 2026年第49周 | 10 个 | [查看详情](./archives/2026/week-49/report.md) |
 | 11-28 | 2026年第48周 | 10 个 | [查看详情](./archives/2026/week-48/report.md) |
 | 11-21 | 2026年第47周 | 10 个 | [查看详情](./archives/2026/week-47/report.md) |
@@ -283,7 +282,6 @@
 | 08-15 | 2026年第33周 | 10 个 | [查看详情](./archives/2026/week-33/report.md) |
 | 08-08 | 2026年第32周 | 10 个 | [查看详情](./archives/2026/week-32/report.md) |
 | 08-01 | 2026年第31周 | 10 个 | [查看详情](./archives/2026/week-31/report.md) |
-| 07-25 | 2026年第30周 | 10 个 | [查看详情](./archives/2026/week-30/report.md) |
 
 [查看完整历史数据](./archives/)
 <!-- HISTORY-END -->

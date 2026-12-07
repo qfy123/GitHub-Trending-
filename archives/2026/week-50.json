@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "report_title": "GitHub趋势排行榜 - 2026年第50周",
+    "year": 2026,
+    "week": 50,
+    "week_range": {
+      "start": "2026-12-06",
+      "end": "2026-12-12"
+    },
+    "total_repositories": 10,
+    "generation_date": "2026-12-12 23:59:59",
+    "next_update": "2026-12-19"
+  },
+  "repositories": [
+    {
+      "full_name": "wrong-nebula/forma",
+      "rank": 1,
+      "stars": 12030,
+      "forks": 976,
+      "overall_score": 92
+    },
+    {
+      "full_name": "larpcity/larp",
+      "rank": 2,
+      "stars": 7455,
+      "forks": 1340,
+      "overall_score": 91
+    },
+    {
+      "full_name": "mxhm11cr/WSM",
+      "rank": 3,
+      "stars": 4752,
+      "forks": 302,
+      "overall_score": 82
+    },
+    {
+      "full_name": "openai/mcpfs",
+      "rank": 4,
+      "stars": 2784,
+      "forks": 153,
+      "overall_score": 76
+    },
+    {
+      "full_name": "seeARMS/keystone",
+      "rank": 5,
+      "stars": 1240,
+      "forks": 137,
+      "overall_score": 75
+    },
+    {
+      "full_name": "luka0x12/Lyra",
+      "rank": 6,
+      "stars": 1766,
+      "forks": 204,
+      "overall_score": 71
+    },
+    {
+      "full_name": "okimesem1983/blender-ai-mcp-addon",
+      "rank": 7,
+      "stars": 1581,
+      "forks": 5,
+      "overall_score": 71
+    },
+    {
+      "full_name": "paipiange/uncensored-nsfw-ai-zh",
+      "rank": 8,
+      "stars": 1334,
+      "forks": 272,
+      "overall_score": 70
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "rank": 9,
+      "stars": 1566,
+      "forks": 157,
+      "overall_score": 69
+    },
+    {
+      "full_name": "xikhar/pixelcore",
+      "rank": 10,
+      "stars": 1226,
+      "forks": 114,
+      "overall_score": 68
+    }
+  ],
+  "generated_at": "2026-12-07T11:17:51.411Z"
+}

@@ -1,66 +1,68 @@
 {
   "metadata": {
-    "report_title": "GitHub趋势排行榜 - 2026年第49周",
+    "report_title": "GitHub趋势排行榜 - 2026年第50周",
     "year": 2026,
-    "week": 49,
+    "week": 50,
     "week_range": {
-      "start": "2026-11-29",
-      "end": "2026-12-05"
+      "start": "2026-12-06",
+      "end": "2026-12-12"
     },
     "total_repositories": 10,
-    "generation_date": "2026-12-05 23:59:59",
-    "next_update": "2026-12-12"
+    "generation_date": "2026-12-12 23:59:59",
+    "next_update": "2026-12-19"
   },
   "repositories": [
     {
       "rank": 1,
-      "name": "VIctory-NVIDIA",
-      "full_name": "trustno1-coder/VIctory-NVIDIA",
-      "owner": "trustno1-coder",
-      "avatar_url": "https://avatars.githubusercontent.com/u/361337194?v=4",
-      "stars": 10124,
-      "forks": 3068,
-      "issues": 2042,
-      "watchers": 10124,
-      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
-      "homepage": "",
-      "clone_url": "https://github.com/trustno1-coder/VIctory-NVIDIA.git",
-      "ssh_url": "git@github.com:trustno1-coder/VIctory-NVIDIA.git",
-      "html_url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "name": "forma",
+      "full_name": "wrong-nebula/forma",
+      "owner": "wrong-nebula",
+      "avatar_url": "https://avatars.githubusercontent.com/u/263823322?v=4",
+      "stars": 12030,
+      "forks": 976,
+      "issues": 156,
+      "watchers": 12030,
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "homepage": null,
+      "clone_url": "https://github.com/wrong-nebula/forma.git",
+      "ssh_url": "git@github.com:wrong-nebula/forma.git",
+      "html_url": "https://github.com/wrong-nebula/forma",
       "language": "Rust",
       "primary_language": "Rust",
       "languages": {
-        "Rust": 14059597,
-        "PowerShell": 238361,
-        "Python": 32656,
-        "Batchfile": 8499,
-        "Shell": 7100
+        "Rust": 2621660,
+        "Python": 1168971,
+        "JavaScript": 74772,
+        "Jupyter Notebook": 23401,
+        "Dockerfile": 612
       },
       "tech_stack": [
         "Rust",
-        "PowerShell",
         "Python",
-        "Batchfile",
-        "Shell",
-        "compatibility-layer",
-        "directx-12",
-        "dlss"
+        "JavaScript",
+        "Jupyter Notebook",
+        "Dockerfile",
+        "3d",
+        "3mf",
+        "ai-agents"
       ],
       "topics": [
-        "compatibility-layer",
-        "directx-12",
-        "dlss",
-        "frame-generation",
-        "nvidia",
-        "rust"
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
       ],
-      "created_at": "2026-11-25T23:35:29Z",
-      "updated_at": "2026-11-30T11:20:49Z",
-      "pushed_at": "2026-11-29T22:54:50Z",
+      "created_at": "2026-12-02T18:09:07Z",
+      "updated_at": "2026-12-07T11:16:58Z",
+      "pushed_at": "2026-12-07T06:24:26Z",
       "ai_summary": {
-        "summary": "一个使用Rust开发的开源项目：VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.，已获得10,124个star。",
+        "summary": "一个使用Rust开发的开源项目：A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server，已获得12,030个star。",
         "highlights": [
-          "10,124 stars",
+          "12,030 stars",
           "Rust"
         ],
         "tech_summary": "Rust",
@@ -68,15 +70,33 @@
         "source": "fallback"
       },
       "images": {
-        "total_count": 0,
-        "image_list": [],
-        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/victory-nvidia",
-        "representative_image": null
+        "total_count": 1,
+        "image_list": [
+          {
+            "filename": "1_readme_hero.png",
+            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/forma/1_readme_hero.png",
+            "size": 1098792,
+            "content_type": "image/png",
+            "downloaded_at": "2026-12-07T11:17:41.676Z",
+            "original_url": "assets/readme_hero.png",
+            "absolute_url": "https://raw.githubusercontent.com/wrong-nebula/forma/main/assets/readme_hero.png"
+          }
+        ],
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/forma",
+        "representative_image": {
+          "filename": "1_readme_hero.png",
+          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/forma/1_readme_hero.png",
+          "size": 1098792,
+          "content_type": "image/png",
+          "downloaded_at": "2026-12-07T11:17:41.676Z",
+          "original_url": "assets/readme_hero.png",
+          "absolute_url": "https://raw.githubusercontent.com/wrong-nebula/forma/main/assets/readme_hero.png"
+        }
       },
       "activity_score": 100,
-      "popularity_score": 85,
+      "popularity_score": 83,
       "freshness_score": 100,
-      "overall_score": 93,
+      "overall_score": 92,
       "trend": {
         "status": "new",
         "star_change": 0,
@@ -86,60 +106,78 @@
     },
     {
       "rank": 2,
-      "name": "victory-fork",
-      "full_name": "fxceless/victory-fork",
-      "owner": "fxceless",
-      "avatar_url": "https://avatars.githubusercontent.com/u/36782933?v=4",
-      "stars": 3397,
-      "forks": 1014,
-      "issues": 1229,
-      "watchers": 3397,
-      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+      "name": "larp",
+      "full_name": "larpcity/larp",
+      "owner": "larpcity",
+      "avatar_url": "https://avatars.githubusercontent.com/u/365798485?v=4",
+      "stars": 7455,
+      "forks": 1340,
+      "issues": 938,
+      "watchers": 7455,
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "homepage": null,
-      "clone_url": "https://github.com/fxceless/victory-fork.git",
-      "ssh_url": "git@github.com:fxceless/victory-fork.git",
-      "html_url": "https://github.com/fxceless/victory-fork",
-      "language": "Rust",
-      "primary_language": "Rust",
+      "clone_url": "https://github.com/larpcity/larp.git",
+      "ssh_url": "git@github.com:larpcity/larp.git",
+      "html_url": "https://github.com/larpcity/larp",
+      "language": "HLSL",
+      "primary_language": "HLSL",
       "languages": {
-        "Rust": 8347991,
-        "PowerShell": 32110,
-        "Python": 6290,
-        "Batchfile": 4328,
-        "Shell": 128
+        "HLSL": 45558548,
+        "Rust": 11077524,
+        "C++": 540923,
+        "Python": 86427,
+        "C": 37643
       },
       "tech_stack": [
+        "HLSL",
         "Rust",
-        "PowerShell",
+        "C++",
         "Python",
-        "Batchfile",
-        "Shell",
+        "C",
         "AWS"
       ],
       "topics": [],
-      "created_at": "2026-11-24T18:02:37Z",
-      "updated_at": "2026-11-30T11:19:05Z",
-      "pushed_at": "2026-11-28T13:25:51Z",
+      "created_at": "2026-12-05T11:09:19Z",
+      "updated_at": "2026-12-07T11:16:43Z",
+      "pushed_at": "2026-12-07T11:14:49Z",
       "ai_summary": {
-        "summary": "一个使用Rust开发的开源项目：Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.，已获得3,397个star。",
+        "summary": "一个使用HLSL开发的开源项目：larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.，已获得7,455个star。",
         "highlights": [
-          "3,397 stars",
-          "Rust"
+          "7,455 stars",
+          "HLSL"
         ],
-        "tech_summary": "Rust",
+        "tech_summary": "HLSL",
         "use_case": "开发工具",
         "source": "fallback"
       },
       "images": {
-        "total_count": 0,
-        "image_list": [],
-        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/victory-fork",
-        "representative_image": null
+        "total_count": 1,
+        "image_list": [
+          {
+            "filename": "1_badge.svg",
+            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/larp/1_badge.svg",
+            "size": 2262,
+            "content_type": "image/svg+xml; charset=utf-8",
+            "downloaded_at": "2026-12-07T11:17:43.001Z",
+            "original_url": "https://github.com/gamingwithhomie/larp/actions/workflows/ci.yml/badge.svg",
+            "absolute_url": "https://github.com/gamingwithhomie/larp/actions/workflows/ci.yml/badge.svg"
+          }
+        ],
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/larp",
+        "representative_image": {
+          "filename": "1_badge.svg",
+          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/larp/1_badge.svg",
+          "size": 2262,
+          "content_type": "image/svg+xml; charset=utf-8",
+          "downloaded_at": "2026-12-07T11:17:43.001Z",
+          "original_url": "https://github.com/gamingwithhomie/larp/actions/workflows/ci.yml/badge.svg",
+          "absolute_url": "https://github.com/gamingwithhomie/larp/actions/workflows/ci.yml/badge.svg"
+        }
       },
-      "activity_score": 99,
-      "popularity_score": 76,
+      "activity_score": 100,
+      "popularity_score": 81,
       "freshness_score": 100,
-      "overall_score": 88,
+      "overall_score": 91,
       "trend": {
         "status": "new",
         "star_change": 0,
@@ -149,75 +187,54 @@
     },
     {
       "rank": 3,
-      "name": "opengame",
-      "full_name": "nexu-io/opengame",
-      "owner": "nexu-io",
-      "avatar_url": "https://avatars.githubusercontent.com/u/263625318?v=4",
-      "stars": 3943,
-      "forks": 597,
-      "issues": 88,
-      "watchers": 3943,
-      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "name": "WSM",
+      "full_name": "mxhm11cr/WSM",
+      "owner": "mxhm11cr",
+      "avatar_url": "https://avatars.githubusercontent.com/u/100222176?v=4",
+      "stars": 4752,
+      "forks": 302,
+      "issues": 41,
+      "watchers": 4752,
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "homepage": null,
-      "clone_url": "https://github.com/nexu-io/opengame.git",
-      "ssh_url": "git@github.com:nexu-io/opengame.git",
-      "html_url": "https://github.com/nexu-io/opengame",
-      "language": "TypeScript",
-      "primary_language": "TypeScript",
+      "clone_url": "https://github.com/mxhm11cr/WSM.git",
+      "ssh_url": "git@github.com:mxhm11cr/WSM.git",
+      "html_url": "https://github.com/mxhm11cr/WSM",
+      "language": "C++",
+      "primary_language": "C++",
       "languages": {
-        "TypeScript": 30452378,
-        "HTML": 13539316,
-        "CSS": 3360964,
-        "JavaScript": 2558961,
-        "Python": 404744,
-        "Shell": 13308,
-        "Dockerfile": 1757,
-        "Perl": 807,
-        "PowerShell": 561,
-        "Batchfile": 201
+        "C++": 1140707,
+        "Shell": 64644,
+        "JavaScript": 54671,
+        "CSS": 39028,
+        "PowerShell": 15957,
+        "HTML": 13741,
+        "Objective-C": 12234,
+        "Inno Setup": 7344,
+        "CMake": 6071,
+        "Makefile": 275
       },
       "tech_stack": [
-        "TypeScript",
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "Python",
+        "C++",
         "Shell",
-        "Dockerfile",
-        "Perl"
+        "JavaScript",
+        "CSS",
+        "PowerShell",
+        "HTML",
+        "Objective-C",
+        "Inno Setup"
       ],
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-game-generator",
-        "claude-code",
-        "codex",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "game-development",
-        "game-engine",
-        "indie-game",
-        "local-first",
-        "mcp",
-        "mini-games",
-        "playable-ads",
-        "threejs",
-        "unity",
-        "unreal-engine",
-        "vibe-coding",
-        "wechat-minigame"
-      ],
-      "created_at": "2026-11-25T10:35:45Z",
-      "updated_at": "2026-11-30T11:16:23Z",
-      "pushed_at": "2026-11-30T11:20:40Z",
+      "topics": [],
+      "created_at": "2026-12-02T08:36:55Z",
+      "updated_at": "2026-12-07T11:16:28Z",
+      "pushed_at": "2026-12-06T18:15:46Z",
       "ai_summary": {
-        "summary": "一个使用TypeScript开发的开源项目：The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).，已获得3,943个star。",
+        "summary": "一个使用C++开发的开源项目：Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.，已获得4,752个star。",
         "highlights": [
-          "3,943 stars",
-          "TypeScript"
+          "4,752 stars",
+          "C++"
         ],
-        "tech_summary": "TypeScript",
+        "tech_summary": "C++",
         "use_case": "开发工具",
         "source": "fallback"
       },
@@ -225,30 +242,30 @@
         "total_count": 1,
         "image_list": [
           {
-            "filename": "1_opengame-logo.svg",
-            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/opengame/1_opengame-logo.svg",
-            "size": 4864,
-            "content_type": "image/svg+xml",
-            "downloaded_at": "2026-11-30T11:24:04.271Z",
-            "original_url": "docs/readme/opengame-logo.svg",
-            "absolute_url": "https://raw.githubusercontent.com/nexu-io/opengame/main/docs/readme/opengame-logo.svg"
+            "filename": "1_logicpro.webp",
+            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/wsm/1_logicpro.webp",
+            "size": 134570,
+            "content_type": "image/webp",
+            "downloaded_at": "2026-12-07T11:17:44.023Z",
+            "original_url": "docs/media/logicpro.webp",
+            "absolute_url": "https://raw.githubusercontent.com/mxhm11cr/WSM/main/docs/media/logicpro.webp"
           }
         ],
-        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/opengame",
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/wsm",
         "representative_image": {
-          "filename": "1_opengame-logo.svg",
-          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/opengame/1_opengame-logo.svg",
-          "size": 4864,
-          "content_type": "image/svg+xml",
-          "downloaded_at": "2026-11-30T11:24:04.271Z",
-          "original_url": "docs/readme/opengame-logo.svg",
-          "absolute_url": "https://raw.githubusercontent.com/nexu-io/opengame/main/docs/readme/opengame-logo.svg"
+          "filename": "1_logicpro.webp",
+          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/wsm/1_logicpro.webp",
+          "size": 134570,
+          "content_type": "image/webp",
+          "downloaded_at": "2026-12-07T11:17:44.023Z",
+          "original_url": "docs/media/logicpro.webp",
+          "absolute_url": "https://raw.githubusercontent.com/mxhm11cr/WSM/main/docs/media/logicpro.webp"
         }
       },
-      "activity_score": 92,
-      "popularity_score": 76,
+      "activity_score": 81,
+      "popularity_score": 75,
       "freshness_score": 100,
-      "overall_score": 86,
+      "overall_score": 82,
       "trend": {
         "status": "new",
         "star_change": 0,
@@ -258,94 +275,55 @@
     },
     {
       "rank": 4,
-      "name": "llm.asm",
-      "full_name": "alesha-pro/llm.asm",
-      "owner": "alesha-pro",
-      "avatar_url": "https://avatars.githubusercontent.com/u/68546545?v=4",
-      "stars": 3927,
-      "forks": 611,
-      "issues": 37,
-      "watchers": 3927,
-      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "name": "mcpfs",
+      "full_name": "openai/mcpfs",
+      "owner": "openai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/14957082?v=4",
+      "stars": 2784,
+      "forks": 153,
+      "issues": 39,
+      "watchers": 2784,
+      "description": "MCP Filesystem Tools",
       "homepage": null,
-      "clone_url": "https://github.com/alesha-pro/llm.asm.git",
-      "ssh_url": "git@github.com:alesha-pro/llm.asm.git",
-      "html_url": "https://github.com/alesha-pro/llm.asm",
-      "language": "Python",
-      "primary_language": "Python",
+      "clone_url": "https://github.com/openai/mcpfs.git",
+      "ssh_url": "org-14957082@github.com:openai/mcpfs.git",
+      "html_url": "https://github.com/openai/mcpfs",
+      "language": "Rust",
+      "primary_language": "Rust",
       "languages": {
-        "Python": 518287,
-        "Assembly": 507062,
-        "C": 271674,
-        "Shell": 89366,
-        "TypeScript": 56908,
-        "Makefile": 8728,
-        "C++": 8148,
-        "Linker Script": 1896
+        "Rust": 274361,
+        "Python": 35276,
+        "Shell": 3296
       },
       "tech_stack": [
+        "Rust",
         "Python",
-        "Assembly",
-        "C",
-        "Shell",
-        "TypeScript",
-        "Makefile",
-        "C++",
-        "Linker Script"
+        "Shell"
       ],
-      "topics": [
-        "assembly",
-        "avx2",
-        "bare-metal",
-        "llm",
-        "machine-learning",
-        "nasm",
-        "osdev",
-        "qwen",
-        "transformer",
-        "x86-64"
-      ],
-      "created_at": "2026-11-25T07:28:51Z",
-      "updated_at": "2026-11-30T11:23:18Z",
-      "pushed_at": "2026-11-29T19:35:30Z",
+      "topics": [],
+      "created_at": "2026-12-01T22:52:12Z",
+      "updated_at": "2026-12-07T11:09:46Z",
+      "pushed_at": "2026-12-01T22:52:24Z",
       "ai_summary": {
-        "summary": "一个使用Python开发的开源项目：Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.，已获得3,927个star。",
+        "summary": "一个使用Rust开发的开源项目：MCP Filesystem Tools，已获得2,784个star。",
         "highlights": [
-          "3,927 stars",
-          "Python"
+          "2,784 stars",
+          "Rust"
         ],
-        "tech_summary": "Python",
+        "tech_summary": "Rust",
         "use_case": "开发工具",
         "source": "fallback"
       },
       "images": {
-        "total_count": 1,
-        "image_list": [
-          {
-            "filename": "1_baremetal-vga.png",
-            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/llm.asm/1_baremetal-vga.png",
-            "size": 11769,
-            "content_type": "image/png",
-            "downloaded_at": "2026-11-30T11:24:05.332Z",
-            "original_url": "assets/baremetal-vga.png",
-            "absolute_url": "https://raw.githubusercontent.com/alesha-pro/llm.asm/main/assets/baremetal-vga.png"
-          }
-        ],
-        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/llm.asm",
-        "representative_image": {
-          "filename": "1_baremetal-vga.png",
-          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/llm.asm/1_baremetal-vga.png",
-          "size": 11769,
-          "content_type": "image/png",
-          "downloaded_at": "2026-11-30T11:24:05.332Z",
-          "original_url": "assets/baremetal-vga.png",
-          "absolute_url": "https://raw.githubusercontent.com/alesha-pro/llm.asm/main/assets/baremetal-vga.png"
-        }
+        "total_count": 0,
+        "image_list": [],
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/mcpfs",
+        "representative_image": null
       },
-      "activity_score": 84,
-      "popularity_score": 76,
+      "activity_score": 71,
+      "popularity_score": 70,
       "freshness_score": 100,
-      "overall_score": 83,
+      "overall_score": 76,
       "trend": {
         "status": "new",
         "star_change": 0,
@@ -355,232 +333,65 @@
     },
     {
       "rank": 5,
-      "name": "ScarlettPort",
-      "full_name": "ZigZagBoi1/ScarlettPort",
-      "owner": "ZigZagBoi1",
-      "avatar_url": "https://avatars.githubusercontent.com/u/66926735?v=4",
-      "stars": 1778,
-      "forks": 245,
-      "issues": 84,
-      "watchers": 1778,
-      "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
-      "homepage": null,
-      "clone_url": "https://github.com/ZigZagBoi1/ScarlettPort.git",
-      "ssh_url": "git@github.com:ZigZagBoi1/ScarlettPort.git",
-      "html_url": "https://github.com/ZigZagBoi1/ScarlettPort",
-      "language": "Rust",
-      "primary_language": "Rust",
-      "languages": {
-        "Rust": 20985146,
-        "PowerShell": 256898,
-        "Python": 88609,
-        "Shell": 7111,
-        "Batchfile": 3851
-      },
-      "tech_stack": [
-        "Rust",
-        "PowerShell",
-        "Python",
-        "Shell",
-        "Batchfile",
-        "amd",
-        "compatibility-layer",
-        "d3d12"
-      ],
-      "topics": [
-        "amd",
-        "compatibility-layer",
-        "d3d12",
-        "directx12",
-        "dxil",
-        "game-port",
-        "native-port",
-        "nvidia",
-        "pc-port",
-        "rust",
-        "shader-recompiler",
-        "shader-translation",
-        "victory",
-        "windows",
-        "xbox",
-        "xbox-series-s",
-        "xbox-series-x"
-      ],
-      "created_at": "2026-11-24T09:36:26Z",
-      "updated_at": "2026-11-30T11:19:11Z",
-      "pushed_at": "2026-11-30T03:29:59Z",
-      "ai_summary": {
-        "summary": "一个使用Rust开发的开源项目：Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.，已获得1,778个star。",
-        "highlights": [
-          "1,778 stars",
-          "Rust"
-        ],
-        "tech_summary": "Rust",
-        "use_case": "开发工具",
-        "source": "fallback"
-      },
-      "images": {
-        "total_count": 1,
-        "image_list": [
-          {
-            "filename": "1_cell-v050.png",
-            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/scarlettport/1_cell-v050.png",
-            "size": 758718,
-            "content_type": "image/png",
-            "downloaded_at": "2026-11-30T11:24:13.184Z",
-            "original_url": "assets/cell-v050.png",
-            "absolute_url": "https://raw.githubusercontent.com/ZigZagBoi1/ScarlettPort/main/assets/cell-v050.png"
-          }
-        ],
-        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/scarlettport",
-        "representative_image": {
-          "filename": "1_cell-v050.png",
-          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/scarlettport/1_cell-v050.png",
-          "size": 758718,
-          "content_type": "image/png",
-          "downloaded_at": "2026-11-30T11:24:13.184Z",
-          "original_url": "assets/cell-v050.png",
-          "absolute_url": "https://raw.githubusercontent.com/ZigZagBoi1/ScarlettPort/main/assets/cell-v050.png"
-        }
-      },
-      "activity_score": 85,
-      "popularity_score": 69,
-      "freshness_score": 100,
-      "overall_score": 80,
-      "trend": {
-        "status": "new",
-        "star_change": 0,
-        "rank_change": 0,
-        "is_new": true
-      }
-    },
-    {
-      "rank": 6,
-      "name": "Reloc",
-      "full_name": "Reukix/Reloc",
-      "owner": "Reukix",
-      "avatar_url": "https://avatars.githubusercontent.com/u/120629904?v=4",
-      "stars": 3801,
-      "forks": 894,
-      "issues": 0,
-      "watchers": 3801,
-      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "homepage": "",
-      "clone_url": "https://github.com/Reukix/Reloc.git",
-      "ssh_url": "git@github.com:Reukix/Reloc.git",
-      "html_url": "https://github.com/Reukix/Reloc",
-      "language": "Swift",
-      "primary_language": "Swift",
-      "languages": {
-        "Swift": 859497,
-        "Objective-C": 71154
-      },
-      "tech_stack": [
-        "Swift",
-        "Objective-C"
-      ],
-      "topics": [],
-      "created_at": "2026-11-25T17:29:48Z",
-      "updated_at": "2026-11-30T11:23:21Z",
-      "pushed_at": "2026-11-30T07:42:12Z",
-      "ai_summary": {
-        "summary": "一个使用Swift开发的开源项目：iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)，已获得3,801个star。",
-        "highlights": [
-          "3,801 stars",
-          "Swift"
-        ],
-        "tech_summary": "Swift",
-        "use_case": "开发工具",
-        "source": "fallback"
-      },
-      "images": {
-        "total_count": 1,
-        "image_list": [
-          {
-            "filename": "1_icon.png",
-            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/reloc/1_icon.png",
-            "size": 335822,
-            "content_type": "image/png",
-            "downloaded_at": "2026-11-30T11:24:06.494Z",
-            "original_url": "docs/icon.png",
-            "absolute_url": "https://raw.githubusercontent.com/Reukix/Reloc/main/docs/icon.png"
-          }
-        ],
-        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/reloc",
-        "representative_image": {
-          "filename": "1_icon.png",
-          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/reloc/1_icon.png",
-          "size": 335822,
-          "content_type": "image/png",
-          "downloaded_at": "2026-11-30T11:24:06.494Z",
-          "original_url": "docs/icon.png",
-          "absolute_url": "https://raw.githubusercontent.com/Reukix/Reloc/main/docs/icon.png"
-        }
-      },
-      "activity_score": 68,
-      "popularity_score": 76,
-      "freshness_score": 100,
-      "overall_score": 78,
-      "trend": {
-        "status": "new",
-        "star_change": 0,
-        "rank_change": 0,
-        "is_new": true
-      }
-    },
-    {
-      "rank": 7,
-      "name": "f-ck_data_brokers",
-      "full_name": "gary23w/f-ck_data_brokers",
-      "owner": "gary23w",
-      "avatar_url": "https://avatars.githubusercontent.com/u/61893883?v=4",
-      "stars": 2790,
-      "forks": 291,
-      "issues": 18,
-      "watchers": 2790,
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "homepage": "https://agent.garrettstimpson.ca/remove",
-      "clone_url": "https://github.com/gary23w/f-ck_data_brokers.git",
-      "ssh_url": "git@github.com:gary23w/f-ck_data_brokers.git",
-      "html_url": "https://github.com/gary23w/f-ck_data_brokers",
+      "name": "keystone",
+      "full_name": "seeARMS/keystone",
+      "owner": "seeARMS",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3957773?v=4",
+      "stars": 1240,
+      "forks": 137,
+      "issues": 42,
+      "watchers": 1240,
+      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "homepage": "https://keystone.armstr.ng",
+      "clone_url": "https://github.com/seeARMS/keystone.git",
+      "ssh_url": "git@github.com:seeARMS/keystone.git",
+      "html_url": "https://github.com/seeARMS/keystone",
       "language": "Python",
       "primary_language": "Python",
       "languages": {
-        "Python": 198052
+        "Python": 3164937,
+        "TypeScript": 262298,
+        "Shell": 73239,
+        "CSS": 6533,
+        "PLpgSQL": 3530,
+        "Dockerfile": 2403,
+        "HTML": 1943
       },
       "tech_stack": [
         "Python",
-        "ccpa",
-        "cli",
-        "data-brokers",
-        "data-deletion",
-        "gdpr",
-        "lgpd",
-        "mcp"
+        "TypeScript",
+        "Shell",
+        "CSS",
+        "PLpgSQL",
+        "Dockerfile",
+        "HTML",
+        "ai-key"
       ],
       "topics": [
-        "ccpa",
-        "cli",
-        "data-brokers",
-        "data-deletion",
-        "gdpr",
-        "lgpd",
-        "mcp",
-        "mcp-server",
-        "opt-out",
-        "personal-data",
-        "pipeda",
-        "privacy",
-        "privacy-tools",
-        "python"
+        "ai-key",
+        "computer-vision",
+        "home-assistant",
+        "homelab",
+        "local-ai",
+        "nvr",
+        "ollama",
+        "onvif",
+        "pgvector",
+        "proxmox",
+        "security-camera",
+        "self-hosted",
+        "ubiquiti",
+        "unifi",
+        "unifi-protect",
+        "unraid"
       ],
-      "created_at": "2026-11-26T17:53:07Z",
-      "updated_at": "2026-11-30T11:22:55Z",
-      "pushed_at": "2026-11-30T11:19:09Z",
+      "created_at": "2026-12-01T19:40:17Z",
+      "updated_at": "2026-12-07T10:36:45Z",
+      "pushed_at": "2026-12-07T03:31:02Z",
       "ai_summary": {
-        "summary": "一个使用Python开发的开源项目：f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.，已获得2,790个star。",
+        "summary": "一个使用Python开发的开源项目：A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.，已获得1,240个star。",
         "highlights": [
-          "2,790 stars",
+          "1,240 stars",
           "Python"
         ],
         "tech_summary": "Python",
@@ -592,29 +403,181 @@
         "image_list": [
           {
             "filename": "1_badge.svg",
-            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/f-ck_data_brokers/1_badge.svg",
-            "size": 2273,
+            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/keystone/1_badge.svg",
+            "size": 2263,
             "content_type": "image/svg+xml; charset=utf-8",
-            "downloaded_at": "2026-11-30T11:24:08.774Z",
-            "original_url": "https://github.com/gary23w/f-ck_data_brokers/actions/workflows/tests.yml/badge.svg",
-            "absolute_url": "https://github.com/gary23w/f-ck_data_brokers/actions/workflows/tests.yml/badge.svg"
+            "downloaded_at": "2026-12-07T11:17:50.352Z",
+            "original_url": "https://github.com/seeARMS/keystone/actions/workflows/ci.yml/badge.svg?branch=main&event=push",
+            "absolute_url": "https://github.com/seeARMS/keystone/actions/workflows/ci.yml/badge.svg?branch=main&event=push"
           }
         ],
-        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/f-ck_data_brokers",
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/keystone",
         "representative_image": {
           "filename": "1_badge.svg",
-          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/f-ck_data_brokers/1_badge.svg",
-          "size": 2273,
+          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/keystone/1_badge.svg",
+          "size": 2263,
           "content_type": "image/svg+xml; charset=utf-8",
-          "downloaded_at": "2026-11-30T11:24:08.774Z",
-          "original_url": "https://github.com/gary23w/f-ck_data_brokers/actions/workflows/tests.yml/badge.svg",
-          "absolute_url": "https://github.com/gary23w/f-ck_data_brokers/actions/workflows/tests.yml/badge.svg"
+          "downloaded_at": "2026-12-07T11:17:50.352Z",
+          "original_url": "https://github.com/seeARMS/keystone/actions/workflows/ci.yml/badge.svg?branch=main&event=push",
+          "absolute_url": "https://github.com/seeARMS/keystone/actions/workflows/ci.yml/badge.svg?branch=main&event=push"
         }
       },
-      "activity_score": 67,
-      "popularity_score": 72,
+      "activity_score": 78,
+      "popularity_score": 64,
       "freshness_score": 100,
-      "overall_score": 76,
+      "overall_score": 75,
+      "trend": {
+        "status": "new",
+        "star_change": 0,
+        "rank_change": 0,
+        "is_new": true
+      }
+    },
+    {
+      "rank": 6,
+      "name": "Lyra",
+      "full_name": "luka0x12/Lyra",
+      "owner": "luka0x12",
+      "avatar_url": "https://avatars.githubusercontent.com/u/218414541?v=4",
+      "stars": 1766,
+      "forks": 204,
+      "issues": 8,
+      "watchers": 1766,
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "homepage": null,
+      "clone_url": "https://github.com/luka0x12/Lyra.git",
+      "ssh_url": "git@github.com:luka0x12/Lyra.git",
+      "html_url": "https://github.com/luka0x12/Lyra",
+      "language": "Python",
+      "primary_language": "Python",
+      "languages": {
+        "Python": 111561
+      },
+      "tech_stack": [
+        "Python"
+      ],
+      "topics": [],
+      "created_at": "2026-12-02T20:52:39Z",
+      "updated_at": "2026-12-07T11:07:32Z",
+      "pushed_at": "2026-12-03T20:44:32Z",
+      "ai_summary": {
+        "summary": "一个使用Python开发的开源项目：A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.，已获得1,766个star。",
+        "highlights": [
+          "1,766 stars",
+          "Python"
+        ],
+        "tech_summary": "Python",
+        "use_case": "开发工具",
+        "source": "fallback"
+      },
+      "images": {
+        "total_count": 0,
+        "image_list": [],
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/lyra",
+        "representative_image": null
+      },
+      "activity_score": 56,
+      "popularity_score": 68,
+      "freshness_score": 100,
+      "overall_score": 71,
+      "trend": {
+        "status": "new",
+        "star_change": 0,
+        "rank_change": 0,
+        "is_new": true
+      }
+    },
+    {
+      "rank": 7,
+      "name": "blender-ai-mcp-addon",
+      "full_name": "okimesem1983/blender-ai-mcp-addon",
+      "owner": "okimesem1983",
+      "avatar_url": "https://avatars.githubusercontent.com/u/356377441?v=4",
+      "stars": 1581,
+      "forks": 5,
+      "issues": 40,
+      "watchers": 1581,
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "homepage": null,
+      "clone_url": "https://github.com/okimesem1983/blender-ai-mcp-addon.git",
+      "ssh_url": "git@github.com:okimesem1983/blender-ai-mcp-addon.git",
+      "html_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "language": null,
+      "primary_language": "Unknown",
+      "languages": {},
+      "tech_stack": [
+        "ai-agents",
+        "ai-assistant",
+        "blender",
+        "blender-addon",
+        "blender-ai",
+        "blender-automation",
+        "blender-mcp",
+        "blender-plugin"
+      ],
+      "topics": [
+        "ai-agents",
+        "ai-assistant",
+        "blender",
+        "blender-addon",
+        "blender-ai",
+        "blender-automation",
+        "blender-mcp",
+        "blender-plugin",
+        "blender-scripting",
+        "bpy",
+        "chatgpt",
+        "claude",
+        "gemini",
+        "llm",
+        "mcp",
+        "mcp-for-blender",
+        "mcp-server",
+        "model-context-protocol",
+        "ollama",
+        "opencode"
+      ],
+      "created_at": "2026-12-04T15:18:15Z",
+      "updated_at": "2026-12-07T09:19:32Z",
+      "pushed_at": "2026-12-04T15:19:32Z",
+      "ai_summary": {
+        "summary": "一个使用Unknown开发的开源项目：AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.，已获得1,581个star。",
+        "highlights": [
+          "1,581 stars",
+          "Unknown"
+        ],
+        "tech_summary": "Unknown",
+        "use_case": "开发工具",
+        "source": "fallback"
+      },
+      "images": {
+        "total_count": 1,
+        "image_list": [
+          {
+            "filename": "1_studio.png",
+            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/blender-ai-mcp-addon/1_studio.png",
+            "size": 136874,
+            "content_type": "image/png",
+            "downloaded_at": "2026-12-07T11:17:47.081Z",
+            "original_url": "docs/images/studio.png",
+            "absolute_url": "https://raw.githubusercontent.com/okimesem1983/blender-ai-mcp-addon/main/docs/images/studio.png"
+          }
+        ],
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/blender-ai-mcp-addon",
+        "representative_image": {
+          "filename": "1_studio.png",
+          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/blender-ai-mcp-addon/1_studio.png",
+          "size": 136874,
+          "content_type": "image/png",
+          "downloaded_at": "2026-12-07T11:17:47.081Z",
+          "original_url": "docs/images/studio.png",
+          "absolute_url": "https://raw.githubusercontent.com/okimesem1983/blender-ai-mcp-addon/main/docs/images/studio.png"
+        }
+      },
+      "activity_score": 72,
+      "popularity_score": 58,
+      "freshness_score": 100,
+      "overall_score": 71,
       "trend": {
         "status": "new",
         "star_change": 0,
@@ -624,92 +587,53 @@
     },
     {
       "rank": 8,
-      "name": "windows-mica-backdrop-customizer",
-      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
-      "owner": "Leaf82770",
-      "avatar_url": "https://avatars.githubusercontent.com/u/357434832?v=4",
-      "stars": 1908,
-      "forks": 1,
+      "name": "uncensored-nsfw-ai-zh",
+      "full_name": "paipiange/uncensored-nsfw-ai-zh",
+      "owner": "paipiange",
+      "avatar_url": "https://avatars.githubusercontent.com/u/133310917?v=4",
+      "stars": 1334,
+      "forks": 272,
       "issues": 0,
-      "watchers": 1908,
-      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
-      "homepage": null,
-      "clone_url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer.git",
-      "ssh_url": "git@github.com:Leaf82770/windows-mica-backdrop-customizer.git",
-      "html_url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-      "language": "C#",
-      "primary_language": "C#",
+      "watchers": 1334,
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "homepage": "https://paipiange.github.io/uncensored-nsfw-ai-zh/",
+      "clone_url": "https://github.com/paipiange/uncensored-nsfw-ai-zh.git",
+      "ssh_url": "git@github.com:paipiange/uncensored-nsfw-ai-zh.git",
+      "html_url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "language": "HTML",
+      "primary_language": "HTML",
       "languages": {
-        "C#": 142954
+        "HTML": 159475,
+        "JavaScript": 13194
       },
       "tech_stack": [
-        "C#",
-        "acrylic",
-        "backdrop",
-        "customization",
-        "desktop",
-        "desktop-app",
-        "dotnet",
-        "fluent-design"
+        "HTML",
+        "JavaScript"
       ],
-      "topics": [
-        "acrylic",
-        "backdrop",
-        "customization",
-        "desktop",
-        "desktop-app",
-        "dotnet",
-        "fluent-design",
-        "mica",
-        "transparency",
-        "win32",
-        "windows",
-        "windows-11",
-        "windows-customization",
-        "winui",
-        "xaml-islands"
-      ],
-      "created_at": "2026-11-27T15:24:42Z",
-      "updated_at": "2026-11-30T10:56:48Z",
-      "pushed_at": "2026-11-27T15:26:21Z",
+      "topics": [],
+      "created_at": "2026-12-01T11:45:03Z",
+      "updated_at": "2026-12-07T11:16:53Z",
+      "pushed_at": "2026-12-06T03:55:19Z",
       "ai_summary": {
-        "summary": "一个使用C#开发的开源项目：Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.，已获得1,908个star。",
+        "summary": "一个使用HTML开发的开源项目：无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+），已获得1,334个star。",
         "highlights": [
-          "1,908 stars",
-          "C#"
+          "1,334 stars",
+          "HTML"
         ],
-        "tech_summary": "C#",
+        "tech_summary": "HTML",
         "use_case": "开发工具",
         "source": "fallback"
       },
       "images": {
-        "total_count": 1,
-        "image_list": [
-          {
-            "filename": "1_banner.png",
-            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/windows-mica-backdrop-customizer/1_banner.png",
-            "size": 1132314,
-            "content_type": "image/png",
-            "downloaded_at": "2026-11-30T11:24:10.407Z",
-            "original_url": "assets/banner.png",
-            "absolute_url": "https://raw.githubusercontent.com/Leaf82770/windows-mica-backdrop-customizer/main/assets/banner.png"
-          }
-        ],
-        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/windows-mica-backdrop-customizer",
-        "representative_image": {
-          "filename": "1_banner.png",
-          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/windows-mica-backdrop-customizer/1_banner.png",
-          "size": 1132314,
-          "content_type": "image/png",
-          "downloaded_at": "2026-11-30T11:24:10.407Z",
-          "original_url": "assets/banner.png",
-          "absolute_url": "https://raw.githubusercontent.com/Leaf82770/windows-mica-backdrop-customizer/main/assets/banner.png"
-        }
+        "total_count": 0,
+        "image_list": [],
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/uncensored-nsfw-ai-zh",
+        "representative_image": null
       },
-      "activity_score": 48,
-      "popularity_score": 56,
+      "activity_score": 54,
+      "popularity_score": 67,
       "freshness_score": 100,
-      "overall_score": 62,
+      "overall_score": 70,
       "trend": {
         "status": "new",
         "star_change": 0,
@@ -719,94 +643,75 @@
     },
     {
       "rank": 9,
-      "name": "windows-pdf-editor",
-      "full_name": "quartzdev666/windows-pdf-editor",
-      "owner": "quartzdev666",
-      "avatar_url": "https://avatars.githubusercontent.com/u/357446714?v=4",
-      "stars": 1869,
-      "forks": 0,
-      "issues": 0,
-      "watchers": 1869,
-      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
-      "homepage": null,
-      "clone_url": "https://github.com/quartzdev666/windows-pdf-editor.git",
-      "ssh_url": "git@github.com:quartzdev666/windows-pdf-editor.git",
-      "html_url": "https://github.com/quartzdev666/windows-pdf-editor",
-      "language": "Python",
-      "primary_language": "Python",
+      "name": "Game-Anything",
+      "full_name": "HKUDS/Game-Anything",
+      "owner": "HKUDS",
+      "avatar_url": "https://avatars.githubusercontent.com/u/118165258?v=4",
+      "stars": 1566,
+      "forks": 157,
+      "issues": 1,
+      "watchers": 1566,
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "homepage": "https://agx.cool",
+      "clone_url": "https://github.com/HKUDS/Game-Anything.git",
+      "ssh_url": "git@github.com:HKUDS/Game-Anything.git",
+      "html_url": "https://github.com/HKUDS/Game-Anything",
+      "language": "JavaScript",
+      "primary_language": "JavaScript",
       "languages": {
-        "Python": 464068,
-        "Shell": 3279
+        "JavaScript": 7062822,
+        "CSS": 586455,
+        "Python": 313080,
+        "HTML": 132835,
+        "C#": 9420,
+        "GDScript": 5349,
+        "Shell": 5031
       },
       "tech_stack": [
+        "JavaScript",
+        "CSS",
         "Python",
+        "HTML",
+        "C#",
+        "GDScript",
         "Shell",
-        "desktop-application",
-        "document-editor",
-        "document-management",
-        "gtk",
-        "gtk3",
-        "linux"
+        "agentic-ai"
       ],
       "topics": [
-        "desktop-application",
-        "document-editor",
-        "document-management",
-        "gtk",
-        "gtk3",
-        "linux",
-        "open-source",
-        "pdf",
-        "pdf-editor",
-        "pdf-manipulation",
-        "pdf-merger",
-        "pdf-organizer",
-        "pdf-splitter",
-        "pdf-tools",
-        "python3",
-        "windows"
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
       ],
-      "created_at": "2026-11-27T15:09:07Z",
-      "updated_at": "2026-11-30T11:23:14Z",
-      "pushed_at": "2026-11-27T15:09:33Z",
+      "created_at": "2026-12-06T05:12:35Z",
+      "updated_at": "2026-12-07T11:16:04Z",
+      "pushed_at": "2026-12-07T10:49:17Z",
       "ai_summary": {
-        "summary": "一个使用Python开发的开源项目：Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.，已获得1,869个star。",
+        "summary": "一个使用JavaScript开发的开源项目：Game-Anything: Play Games. Learn Anything，已获得1,566个star。",
         "highlights": [
-          "1,869 stars",
-          "Python"
+          "1,566 stars",
+          "JavaScript"
         ],
-        "tech_summary": "Python",
+        "tech_summary": "JavaScript",
         "use_case": "开发工具",
         "source": "fallback"
       },
       "images": {
-        "total_count": 1,
-        "image_list": [
-          {
-            "filename": "1_banner.png",
-            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/windows-pdf-editor/1_banner.png",
-            "size": 1117755,
-            "content_type": "image/png",
-            "downloaded_at": "2026-11-30T11:24:11.948Z",
-            "original_url": "assets/banner.png",
-            "absolute_url": "https://raw.githubusercontent.com/quartzdev666/windows-pdf-editor/main/assets/banner.png"
-          }
-        ],
-        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/windows-pdf-editor",
-        "representative_image": {
-          "filename": "1_banner.png",
-          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/windows-pdf-editor/1_banner.png",
-          "size": 1117755,
-          "content_type": "image/png",
-          "downloaded_at": "2026-11-30T11:24:11.948Z",
-          "original_url": "assets/banner.png",
-          "absolute_url": "https://raw.githubusercontent.com/quartzdev666/windows-pdf-editor/main/assets/banner.png"
-        }
+        "total_count": 0,
+        "image_list": [],
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/game-anything",
+        "representative_image": null
       },
-      "activity_score": 48,
-      "popularity_score": 54,
+      "activity_score": 54,
+      "popularity_score": 66,
       "freshness_score": 100,
-      "overall_score": 61,
+      "overall_score": 69,
       "trend": {
         "status": "new",
         "star_change": 0,
@@ -816,67 +721,42 @@
     },
     {
       "rank": 10,
-      "name": "windows-keyboard-manager",
-      "full_name": "hollow-445/windows-keyboard-manager",
-      "owner": "hollow-445",
-      "avatar_url": "https://avatars.githubusercontent.com/u/358397851?v=4",
-      "stars": 1762,
-      "forks": 0,
-      "issues": 0,
-      "watchers": 1762,
-      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
-      "homepage": null,
-      "clone_url": "https://github.com/hollow-445/windows-keyboard-manager.git",
-      "ssh_url": "git@github.com:hollow-445/windows-keyboard-manager.git",
-      "html_url": "https://github.com/hollow-445/windows-keyboard-manager",
-      "language": "Haskell",
-      "primary_language": "Haskell",
+      "name": "pixelcore",
+      "full_name": "xikhar/pixelcore",
+      "owner": "xikhar",
+      "avatar_url": "https://avatars.githubusercontent.com/u/215908419?v=4",
+      "stars": 1226,
+      "forks": 114,
+      "issues": 3,
+      "watchers": 1226,
+      "description": "An Agent Skill for making pixel art games and animations",
+      "homepage": "",
+      "clone_url": "https://github.com/xikhar/pixelcore.git",
+      "ssh_url": "git@github.com:xikhar/pixelcore.git",
+      "html_url": "https://github.com/xikhar/pixelcore",
+      "language": "JavaScript",
+      "primary_language": "JavaScript",
       "languages": {
-        "Haskell": 272293,
-        "Nix": 18820,
-        "C++": 18575,
-        "C": 11792,
-        "Shell": 2314,
-        "Makefile": 206
+        "JavaScript": 4588134,
+        "HTML": 22869
       },
       "tech_stack": [
-        "Haskell",
-        "Nix",
-        "C++",
-        "C",
-        "Shell",
-        "Makefile",
-        "automation",
-        "configuration"
+        "JavaScript",
+        "HTML",
+        "Node.js",
+        "AWS"
       ],
-      "topics": [
-        "automation",
-        "configuration",
-        "cross-platform",
-        "customization",
-        "desktop",
-        "haskell",
-        "key-mapping",
-        "keybindings",
-        "keyboard",
-        "keyboard-layout",
-        "keyboard-remapping",
-        "linux",
-        "macos",
-        "open-source",
-        "productivity",
-        "windows"
-      ],
-      "created_at": "2026-11-27T15:16:16Z",
-      "updated_at": "2026-11-30T11:22:18Z",
-      "pushed_at": "2026-11-27T15:16:42Z",
+      "topics": [],
+      "created_at": "2026-12-04T00:52:37Z",
+      "updated_at": "2026-12-07T11:15:06Z",
+      "pushed_at": "2026-12-05T21:00:14Z",
       "ai_summary": {
-        "summary": "一个使用Haskell开发的开源项目：Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.，已获得1,762个star。",
+        "summary": "一个使用JavaScript开发的开源项目：An Agent Skill for making pixel art games and animations，已获得1,226个star。",
         "highlights": [
-          "1,762 stars",
-          "Haskell"
+          "1,226 stars",
+          "JavaScript"
         ],
-        "tech_summary": "Haskell",
+        "tech_summary": "JavaScript",
         "use_case": "开发工具",
         "source": "fallback"
       },
@@ -884,30 +764,30 @@
         "total_count": 1,
         "image_list": [
           {
-            "filename": "1_banner.png",
-            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/windows-keyboard-manager/1_banner.png",
-            "size": 1137477,
+            "filename": "1_daylight-fog-layers.png",
+            "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/pixelcore/1_daylight-fog-layers.png",
+            "size": 101463,
             "content_type": "image/png",
-            "downloaded_at": "2026-11-30T11:24:14.784Z",
-            "original_url": "assets/banner.png",
-            "absolute_url": "https://raw.githubusercontent.com/hollow-445/windows-keyboard-manager/main/assets/banner.png"
+            "downloaded_at": "2026-12-07T11:17:51.406Z",
+            "original_url": "skills/pixelcore/assets/gallery/source/daylight-fog-layers.png",
+            "absolute_url": "https://raw.githubusercontent.com/xikhar/pixelcore/main/skills/pixelcore/assets/gallery/source/daylight-fog-layers.png"
           }
         ],
-        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/windows-keyboard-manager",
+        "image_dir": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/pixelcore",
         "representative_image": {
-          "filename": "1_banner.png",
-          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-49/windows-keyboard-manager/1_banner.png",
-          "size": 1137477,
+          "filename": "1_daylight-fog-layers.png",
+          "filepath": "/home/runner/work/GitHub-Trending-/GitHub-Trending-/images/2026/week-50/pixelcore/1_daylight-fog-layers.png",
+          "size": 101463,
           "content_type": "image/png",
-          "downloaded_at": "2026-11-30T11:24:14.784Z",
-          "original_url": "assets/banner.png",
-          "absolute_url": "https://raw.githubusercontent.com/hollow-445/windows-keyboard-manager/main/assets/banner.png"
+          "downloaded_at": "2026-12-07T11:17:51.406Z",
+          "original_url": "skills/pixelcore/assets/gallery/source/daylight-fog-layers.png",
+          "absolute_url": "https://raw.githubusercontent.com/xikhar/pixelcore/main/skills/pixelcore/assets/gallery/source/daylight-fog-layers.png"
         }
       },
-      "activity_score": 48,
-      "popularity_score": 54,
+      "activity_score": 53,
+      "popularity_score": 64,
       "freshness_score": 100,
-      "overall_score": 61,
+      "overall_score": 68,
       "trend": {
         "status": "new",
         "star_change": 0,
@@ -917,80 +797,80 @@
     }
   ],
   "statistics": {
-    "total_stars": 35299,
-    "total_forks": 6721,
-    "average_stars": 3530,
-    "average_forks": 672,
+    "total_stars": 35734,
+    "total_forks": 3660,
+    "average_stars": 3573,
+    "average_forks": 366,
     "top_languages": [
       {
         "name": "Rust",
-        "count": 3
+        "count": 2
       },
       {
         "name": "Python",
-        "count": 3
+        "count": 2
       },
       {
-        "name": "TypeScript",
+        "name": "JavaScript",
+        "count": 2
+      },
+      {
+        "name": "HLSL",
         "count": 1
       },
       {
-        "name": "Swift",
-        "count": 1
-      },
-      {
-        "name": "C#",
+        "name": "C++",
         "count": 1
       }
     ],
     "top_topics": [
       {
-        "name": "windows",
-        "count": 4
-      },
-      {
-        "name": "compatibility-layer",
-        "count": 2
-      },
-      {
-        "name": "nvidia",
-        "count": 2
-      },
-      {
-        "name": "rust",
-        "count": 2
+        "name": "ai-agents",
+        "count": 3
       },
       {
         "name": "mcp",
         "count": 2
       },
       {
-        "name": "customization",
+        "name": "ollama",
         "count": 2
       },
       {
-        "name": "desktop",
+        "name": "llm",
         "count": 2
       },
       {
-        "name": "linux",
-        "count": 2
+        "name": "3d",
+        "count": 1
       },
       {
-        "name": "open-source",
-        "count": 2
+        "name": "3mf",
+        "count": 1
       },
       {
-        "name": "directx-12",
+        "name": "cad",
+        "count": 1
+      },
+      {
+        "name": "gltf",
+        "count": 1
+      },
+      {
+        "name": "rust",
+        "count": 1
+      },
+      {
+        "name": "step",
         "count": 1
       }
     ],
     "score_distribution": {
-      "min": 61,
-      "max": 93,
+      "min": 68,
+      "max": 92,
       "average": 77,
-      "median": 79
+      "median": 73
     }
   },
-  "generated_at": "2026-11-30T11:24:14.788Z"
+  "generated_at": "2026-12-07T11:17:51.411Z"
 }
